@@ -32,6 +32,11 @@ async function fetchJson<T>(url: string, ms = 8000): Promise<T> {
 
 async function probeApi(): Promise<boolean> {
   if (apiAvailable !== null) return apiAvailable;
+  // Pure static hosting (GitHub Pages) has no /api — skip the probe to keep the console clean.
+  if (typeof location !== 'undefined' && /\.github\.io$/i.test(location.hostname)) {
+    apiAvailable = false;
+    return false;
+  }
   if (!probePromise) {
     probePromise = (async () => {
       try {
