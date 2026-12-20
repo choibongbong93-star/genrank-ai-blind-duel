@@ -1,0 +1,35 @@
+name: Weekly GenRank.com snapshot refresh
+
+# GenRank.com 한국어 지수는 매주 일요일 00:00 KST에 시작해 주중에 측정이 끝납니다.
+# 매주 월요일 09:15 KST(00:15 UTC)에 API v2 로 최신 완료 호를 받아 스냅샷을 갱신합니다.
+on:
+  schedule:
+    - cron: '15 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Refresh snapshot from GenRank.com API v2 (server-side key)
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: node scripts/refresh-snapshot.mjs
+      - name: Commit refreshed snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/fallback
+          if git diff --cached --quiet; then
+            echo "No snapshot change — nothing to commit."
+          else
+            git commit -m "chore(snapshot): weekly GenRank.com API refresh"
+            git push
+          fi
