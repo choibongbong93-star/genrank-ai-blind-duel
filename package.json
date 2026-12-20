@@ -1,0 +1,30 @@
+{
+  "name": "genrank-ai-blind-duel",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI 6인의 선택 — GenRank.com API 기반 블라인드 1위 퀴즈 & AI 편향 레이더",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "node server.mjs",
+    "typecheck": "tsc --noEmit",
+    "refresh:snapshot": "node scripts/refresh-snapshot.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
