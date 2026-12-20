@@ -90,7 +90,7 @@
 
 - **키 노출 0** — `GENRANK_API_KEY`는 서버 환경변수에서만 읽어요(`api/_lib/genrank.js`). 브라우저 번들·저장소 어디에도 키가 없고, `.env`는 `.gitignore` 대상이며 `.env.example`은 빈 값만 담고 있어요. 클라이언트는 GenRank.com을 직접 부르지 않아요(GenRank API는 CORS 헤더가 없어서 서버 프록시가 필수).
 - **두 가지 배포 모두 동작**
-  - **GitHub Pages(현재 공개 주소)**: 서버가 없으므로 주간 스냅샷(`public/data/fallback/`)을 서빙. `meta.mode = "snapshot"`과 함께 화면 하단에 데이터 안내가 투명하게 표시돼요. 스냅샷은 같은 형식으로 GitHub Actions가 **GenRank.com API v2에서 매주 자동 갱신**합니다(`.github/workflows/weekly-snapshot.yml`).
+  - **GitHub Pages(현재 공개 주소)**: `gh-pages` 브랜치에 빌드된 정적 사이트(`dist/`)를 서빙하며, 서버가 없으므로 주간 스냅샷(`public/data/fallback/`)을 사용해요. `meta.mode = "snapshot"`과 함께 화면 하단에 데이터 안내가 투명하게 표시돼요. 같은 형식의 스냅샷을 GitHub Actions로 **GenRank.com API v2에서 매주 자동 갱신**하려면 `docs/workflows/weekly-snapshot.yml` 템플릿을 `.github/workflows/`에 복사해 사용하세요.
   - **Vercel(서버리스)**: `vercel.json` + `api/index.js`로 `/api/*` 프록시가 켜져 실시간 API 응답(캐시 경유)을 그대로 보여줘요. `GENRANK_API_KEY`를 환경변수에 넣고 배포하면 끝.
 - **로컬 실행**은 `server.mjs`가 같은 `api/_lib/handler.js`를 그대로 사용해요.
 - 응답이 없거나 느리거나 429가 와도 화면이 깨지지 않아요: 빈 상태 문구, 로딩 스피너, 오류 배너 + "다시 시도", 오류 시 직전 캐시 → 없으면 스냅샷으로 폴백하고 안내 문구를 함께 표시.
@@ -163,7 +163,7 @@ src/
   components/              Header · QuizView · CompareView · ReportView · RadarChart · Heatmap ·
                            BumpChart · DonutChart · AgreementMatrix · Gauge · …
   styles.css               다크 테마 · Pretendard 가변 굵기(서브셋 woff2) · 반응형
-.github/workflows/
+docs/workflows/            GitHub Actions 워크플로 템플릿 (.github/workflows/로 복사해 사용)
   deploy-pages.yml         main 푸시 → 빌드 → GitHub Pages 배포
   weekly-snapshot.yml      매주 월 09:15 KST → API v2로 스냅샷 갱신 커밋 → 재배포
 screenshots/               QC 스크린샷 (desktop_home · mobile_quiz · compare_view 등)
