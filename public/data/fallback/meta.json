@@ -1,0 +1,62 @@
+{
+  "mode": "snapshot",
+  "has_live_api": false,
+  "language": "ko",
+  "week_start": "2026-12-20",
+  "week_label": "2026-52",
+  "edition": "2026년 12월 20일",
+  "previous_week": "2026-12-13",
+  "methodology_version": "v7.2",
+  "generated_at": "2026-12-21T00:50:00.000Z",
+  "source": "출처: GenRank.com",
+  "source_url": "https://www.genrank.com/ko-kr",
+  "surfaces": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "model": "GPT-6 Luna",
+      "weight": 0.25,
+      "color": "#34D399"
+    },
+    {
+      "id": "naver-briefing",
+      "name": "네이버 AI 브리핑",
+      "model": "Naver AI Briefing",
+      "weight": 0.23,
+      "color": "#A3E635"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "model": "Claude Haiku 5.5",
+      "weight": 0.19,
+      "color": "#F08A5D"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "model": "Gemini 3.5 Flash-Lite",
+      "weight": 0.16,
+      "color": "#60A5FA"
+    },
+    {
+      "id": "google-aio",
+      "name": "구글 AI 개요",
+      "model": "Google AI Overviews",
+      "weight": 0.09,
+      "color": "#FBBF24"
+    },
+    {
+      "id": "naver-tab",
+      "name": "네이버 AI탭",
+      "model": "Naver AI Tab",
+      "weight": 0.08,
+      "color": "#C084FC"
+    }
+  ],
+  "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다.",
+  "stats": {
+    "categories_covered": 11,
+    "coverage_note": "GenRank.com 한국어 지수(2026-52주)의 공개 카테고리 페이지에서 확인한 대표 카테고리 스냅샷입니다. API 키를 설정하면 498개 순위 카테고리 전체를 실시간으로 조회합니다."
+  }
+}

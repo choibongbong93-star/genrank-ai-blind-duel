@@ -1,0 +1,1825 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "software-ecommerce-platforms",
+    "name": "이커머스 플랫폼",
+    "emoji": "🛒",
+    "parent": "소프트웨어 및 디지털 제품",
+    "questions": 6,
+    "brands": 102,
+    "source_url": "https://www.genrank.com/ko-kr/c/software-ecommerce-platforms"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "스마트스토어",
+      "name": "스마트스토어",
+      "score": 316.3,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "cafe24",
+      "name": "Cafe24",
+      "score": 244.7,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "shopify-2",
+      "name": "Shopify",
+      "score": 212.2,
+      "previous_rank": 3,
+      "change": 0
+    },
+    {
+      "rank": 4,
+      "slug": "아임웹",
+      "name": "아임웹",
+      "score": 146.8,
+      "previous_rank": 4,
+      "change": 0
+    },
+    {
+      "rank": 5,
+      "slug": "쿠팡",
+      "name": "쿠팡",
+      "score": 98.2,
+      "previous_rank": 5,
+      "change": 0
+    },
+    {
+      "rank": 6,
+      "slug": "네이버-라이브-쇼핑",
+      "name": "네이버 라이브 쇼핑",
+      "score": 94.3,
+      "previous_rank": 6,
+      "change": 0
+    },
+    {
+      "rank": 7,
+      "slug": "카카오-쇼핑라이브",
+      "name": "카카오 쇼핑라이브",
+      "score": 62.3,
+      "previous_rank": 8,
+      "change": 1
+    },
+    {
+      "rank": 8,
+      "slug": "woocommerce-2",
+      "name": "WooCommerce",
+      "score": 59.6,
+      "previous_rank": 10,
+      "change": 2
+    },
+    {
+      "rank": 9,
+      "slug": "쇼피",
+      "name": "쇼피",
+      "score": 55.6,
+      "previous_rank": 7,
+      "change": -2
+    },
+    {
+      "rank": 10,
+      "slug": "ebay-2",
+      "name": "eBay",
+      "score": 54.9,
+      "previous_rank": 9,
+      "change": -1
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "스마트스토어",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "Cafe24",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "Shopify",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "아임웹",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "쿠팡",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "네이버 라이브 쇼핑",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "카카오 쇼핑라이브",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "WooCommerce",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "쇼피",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "eBay",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 17
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 17
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "G마켓",
+        "current_rank": 12,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 16
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 12
+          }
+        ]
+      },
+      {
+        "name": "쿠팡 라이브",
+        "current_rank": 14,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 14
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 24,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "스마트스토어",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 16,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 16,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 13,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Cafe24",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 10,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 13,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 16,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Shopify",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 11,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 10,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 16,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 10,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "아임웹",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 9,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 8,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "쿠팡",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 8,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "네이버 라이브 쇼핑",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "카카오 쇼핑라이브",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 2,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "WooCommerce",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 9,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "쇼피",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "eBay",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 24
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 12,
+        "move": ""
+      },
+      {
+        "rank": 2,
+        "domain": "shopify.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 9,
+        "move": ""
+      },
+      {
+        "rank": 32,
+        "domain": "help.sell.smartstore.naver.com",
+        "type": "shopping",
+        "type_label": "쇼핑",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 42,
+        "domain": "youtube.com",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 52,
+        "domain": "imweb.me",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 6,
+        "domain": "kmong.com",
+        "type": "directory",
+        "type_label": "리뷰 및 중개 플랫폼",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 71,
+        "domain": "marketpilot.it",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 8,
+        "domain": "cafe24.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 9,
+        "domain": "openads.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "poomgo.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 126,
+        "share": 0.7590361445783133
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 17,
+        "share": 0.10240963855421686
+      },
+      {
+        "type": "shopping",
+        "label": "쇼핑",
+        "count": 9,
+        "share": 0.05421686746987952
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 5,
+        "share": 0.030120481927710843
+      },
+      {
+        "type": "directory",
+        "label": "리뷰 및 중개 플랫폼",
+        "count": 3,
+        "share": 0.018072289156626505
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 3,
+        "share": 0.018072289156626505
+      },
+      {
+        "type": "reference",
+        "label": "참고 자료",
+        "count": 3,
+        "share": 0.018072289156626505
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 80,
+    "divergence_index": 20,
+    "grade": {
+      "code": "mixed",
+      "label": "살짝 갈림",
+      "emoji": "🤔",
+      "desc": "AI마다 취향이 조금씩 달라요."
+    },
+    "top_pick_agreement": {
+      "agree": 3,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "스마트스토어",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "스마트스토어",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "Shopify",
+          "entity_rank": 3,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "Cafe24",
+          "entity_rank": 2,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "스마트스토어",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "Cafe24",
+          "entity_rank": 2,
+          "matches_overall": false
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "스마트스토어",
+        "rank": 1,
+        "score": 316.3,
+        "consensus": 0.8789171611913146,
+        "consensus_pct": 88,
+        "mean_rate": 0.5763888888888888,
+        "min_rate": 0.5,
+        "max_rate": 0.6666666666666666,
+        "spread": 0.16666666666666663,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.5833333333333334,
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.6666666666666666,
+            "mentions": 16,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5,
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.5,
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.6666666666666666,
+            "mentions": 16,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.5416666666666666,
+            "mentions": 13,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "Cafe24",
+        "rank": 2,
+        "score": 244.7,
+        "consensus": 0.8584767102848234,
+        "consensus_pct": 86,
+        "mean_rate": 0.548611111111111,
+        "min_rate": 0.4166666666666667,
+        "max_rate": 0.6666666666666666,
+        "spread": 0.24999999999999994,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.5833333333333334,
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.4166666666666667,
+            "mentions": 10,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5,
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.5833333333333334,
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.5416666666666666,
+            "mentions": 13,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.6666666666666666,
+            "mentions": 16,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "Shopify",
+        "rank": 3,
+        "score": 212.2,
+        "consensus": 0.8198226515347137,
+        "consensus_pct": 82,
+        "mean_rate": 0.5069444444444444,
+        "min_rate": 0.4166666666666667,
+        "max_rate": 0.6666666666666666,
+        "spread": 0.24999999999999994,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.4583333333333333,
+            "mentions": 11,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.4166666666666667,
+            "mentions": 10,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.6666666666666666,
+            "mentions": 16,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.5833333333333334,
+            "mentions": 14,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.5,
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.4166666666666667,
+            "mentions": 10,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "아임웹",
+        "rank": 4,
+        "score": 146.8,
+        "consensus": 0.7611285732506199,
+        "consensus_pct": 76,
+        "mean_rate": 0.34027777777777785,
+        "min_rate": 0.25,
+        "max_rate": 0.5,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2916666666666667,
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.375,
+            "mentions": 9,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.5,
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.2916666666666667,
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.3333333333333333,
+            "mentions": 8,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "쿠팡",
+        "rank": 5,
+        "score": 98.2,
+        "consensus": 0.6655800025508678,
+        "consensus_pct": 67,
+        "mean_rate": 0.24305555555555555,
+        "min_rate": 0.125,
+        "max_rate": 0.3333333333333333,
+        "spread": 0.20833333333333331,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.20833333333333334,
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.125,
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.3333333333333333,
+            "mentions": 8,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.2916666666666667,
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.3333333333333333,
+            "mentions": 8,
+            "trials": 24
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "쿠팡",
+      "rank": 5,
+      "score": 98.2,
+      "consensus": 0.6655800025508678,
+      "consensus_pct": 67,
+      "mean_rate": 0.24305555555555555,
+      "min_rate": 0.125,
+      "max_rate": 0.3333333333333333,
+      "spread": 0.20833333333333331,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.20833333333333334,
+          "mentions": 5,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.16666666666666666,
+          "mentions": 4,
+          "trials": 24
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.125,
+          "mentions": 3,
+          "trials": 24
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.3333333333333333,
+          "mentions": 8,
+          "trials": 24
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.2916666666666667,
+          "mentions": 7,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.3333333333333333,
+          "mentions": 8,
+          "trials": 24
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "스마트스토어",
+      "rank": 1,
+      "score": 316.3,
+      "consensus": 0.8789171611913146,
+      "consensus_pct": 88,
+      "mean_rate": 0.5763888888888888,
+      "min_rate": 0.5,
+      "max_rate": 0.6666666666666666,
+      "spread": 0.16666666666666663,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.5833333333333334,
+          "mentions": 14,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.6666666666666666,
+          "mentions": 16,
+          "trials": 24
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.5,
+          "mentions": 12,
+          "trials": 24
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.5,
+          "mentions": 12,
+          "trials": 24
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.6666666666666666,
+          "mentions": 16,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.5416666666666666,
+          "mentions": 13,
+          "trials": 24
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.425,
+        "coverage": 7,
+        "top_pick": "스마트스토어",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.5833333333333334,
+        "top_pick_mentions": 14,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.38333333333333336,
+        "coverage": 8,
+        "top_pick": "스마트스토어",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.6666666666666666,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.4333333333333333,
+        "coverage": 8,
+        "top_pick": "Shopify",
+        "top_pick_rank": 3,
+        "top_pick_rate": 0.6666666666666666,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.5000000000000001,
+        "coverage": 8,
+        "top_pick": "Cafe24",
+        "top_pick_rank": 2,
+        "top_pick_rate": 0.5833333333333334,
+        "top_pick_mentions": 14,
+        "agrees_with_majority": false,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.4583333333333333,
+        "coverage": 8,
+        "top_pick": "스마트스토어",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.6666666666666666,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.4583333333333333,
+        "coverage": 8,
+        "top_pick": "Cafe24",
+        "top_pick_rank": 2,
+        "top_pick_rate": 0.6666666666666666,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          0.8353658536585366,
+          0.6625891564490792,
+          0.9002813819046396,
+          0.9695121951219512,
+          0.9818362138701557
+        ],
+        [
+          0.8353658536585366,
+          1,
+          0.8650469542529646,
+          0.8252579334125862,
+          0.8597560975609756,
+          0.7878932580439522
+        ],
+        [
+          0.6625891564490792,
+          0.8650469542529646,
+          1,
+          0.7611417840638671,
+          0.6441839021032715,
+          0.6158994588310402
+        ],
+        [
+          0.9002813819046396,
+          0.8252579334125862,
+          0.7611417840638671,
+          1,
+          0.8565177036176085,
+          0.901055742982471
+        ],
+        [
+          0.9695121951219512,
+          0.8597560975609756,
+          0.6441839021032715,
+          0.8565177036176085,
+          1,
+          0.969714779131018
+        ],
+        [
+          0.9818362138701557,
+          0.7878932580439522,
+          0.6158994588310402,
+          0.901055742982471,
+          0.969714779131018,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "WooCommerce",
+          "rank": 8,
+          "previous_rank": 10,
+          "delta": 2
+        },
+        {
+          "name": "카카오 쇼핑라이브",
+          "rank": 7,
+          "previous_rank": 8,
+          "delta": 1
+        }
+      ],
+      "fallers": [
+        {
+          "name": "쇼피",
+          "rank": 9,
+          "previous_rank": 7,
+          "delta": -2
+        },
+        {
+          "name": "eBay",
+          "rank": 10,
+          "previous_rank": 9,
+          "delta": -1
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 166,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 126,
+          "share": 0.7590361445783133
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 17,
+          "share": 0.10240963855421686
+        },
+        {
+          "type": "shopping",
+          "label": "쇼핑",
+          "count": 9,
+          "share": 0.05421686746987952
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 5,
+          "share": 0.030120481927710843
+        },
+        {
+          "type": "directory",
+          "label": "리뷰 및 중개 플랫폼",
+          "count": 3,
+          "share": 0.018072289156626505
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 3,
+          "share": 0.018072289156626505
+        },
+        {
+          "type": "reference",
+          "label": "참고 자료",
+          "count": 3,
+          "share": 0.018072289156626505
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 126,
+        "share": 0.7590361445783133
+      },
+      "top_named_type": {
+        "type": "portal",
+        "label": "포털",
+        "count": 17,
+        "share": 0.10240963855421686
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 12,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 3곳이 '스마트스토어'를 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '쿠팡'(합의도 67%), 가장 고르게 불린 브랜드는 '스마트스토어'(88%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 10위→8위 'WooCommerce', 가장 많이 내린 브랜드는 7위→9위 '쇼피'예요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '포털'(10%)이에요.",
+      "'Claude'는 'Shopify'를 1위로 지목해 전체 1위 '스마트스토어'와 갈렸어요."
+    ]
+  }
+}

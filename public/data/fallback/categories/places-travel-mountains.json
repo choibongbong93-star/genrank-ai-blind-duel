@@ -1,0 +1,1837 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "places-travel-mountains",
+    "name": "산 및 등산로",
+    "emoji": "⛰️",
+    "parent": "장소 및 위치",
+    "questions": 5,
+    "brands": 235,
+    "source_url": "https://www.genrank.com/ko-kr/c/places-travel-mountains"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "설악산",
+      "name": "설악산",
+      "score": 172.4,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "아차산",
+      "name": "아차산",
+      "score": 135.3,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "덕유산",
+      "name": "덕유산",
+      "score": 107.1,
+      "previous_rank": 5,
+      "change": 2
+    },
+    {
+      "rank": 4,
+      "slug": "북한산",
+      "name": "북한산",
+      "score": 106.5,
+      "previous_rank": 3,
+      "change": -1
+    },
+    {
+      "rank": 5,
+      "slug": "한라산",
+      "name": "한라산",
+      "score": 90.8,
+      "previous_rank": 4,
+      "change": -1
+    },
+    {
+      "rank": 6,
+      "slug": "인왕산",
+      "name": "인왕산",
+      "score": 87.1,
+      "previous_rank": 7,
+      "change": 1
+    },
+    {
+      "rank": 7,
+      "slug": "내장산",
+      "name": "내장산",
+      "score": 80.4,
+      "previous_rank": 9,
+      "change": 2
+    },
+    {
+      "rank": 8,
+      "slug": "태백산",
+      "name": "태백산",
+      "score": 76.2,
+      "previous_rank": 8,
+      "change": 0
+    },
+    {
+      "rank": 9,
+      "slug": "지리산",
+      "name": "지리산",
+      "score": 72.2,
+      "previous_rank": 6,
+      "change": -3
+    },
+    {
+      "rank": 10,
+      "slug": "오대산",
+      "name": "오대산",
+      "score": 60.2,
+      "previous_rank": 10,
+      "change": 0
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "설악산",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "아차산",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "덕유산",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "북한산",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "한라산",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "인왕산",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "내장산",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "태백산",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "지리산",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "오대산",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "소백산",
+        "current_rank": 11,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 11
+          }
+        ]
+      },
+      {
+        "name": "주왕산",
+        "current_rank": 12,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 12
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 20,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "설악산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "아차산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 8,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "덕유산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "북한산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "한라산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 9,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "인왕산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "내장산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "태백산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "지리산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "오대산",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 15,
+        "move": ""
+      },
+      {
+        "rank": 23,
+        "domain": "tourtoctoc.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 6,
+        "move": ""
+      },
+      {
+        "rank": 31,
+        "domain": "youtube.com",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 4,
+        "domain": "cafe.daum.net",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 52,
+        "domain": "v.daum.net",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 62,
+        "domain": "kr.trip.com",
+        "type": "directory",
+        "type_label": "리뷰 및 중개 플랫폼",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 7,
+        "domain": "a-ha.io",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 8,
+        "domain": "cafe.naver.com",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 9,
+        "domain": "ardentnews.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 2,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "balpumnews.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 2,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 55,
+        "share": 0.47413793103448276
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 26,
+        "share": 0.22413793103448276
+      },
+      {
+        "type": "community",
+        "label": "커뮤니티",
+        "count": 11,
+        "share": 0.09482758620689655
+      },
+      {
+        "type": "public",
+        "label": "공공",
+        "count": 10,
+        "share": 0.08620689655172414
+      },
+      {
+        "type": "directory",
+        "label": "리뷰 및 중개 플랫폼",
+        "count": 5,
+        "share": 0.04310344827586207
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 5,
+        "share": 0.04310344827586207
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 4,
+        "share": 0.034482758620689655
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 67,
+    "divergence_index": 33,
+    "grade": {
+      "code": "mixed",
+      "label": "살짝 갈림",
+      "emoji": "🤔",
+      "desc": "AI마다 취향이 조금씩 달라요."
+    },
+    "top_pick_agreement": {
+      "agree": 5,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "설악산",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "설악산",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "설악산",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "설악산",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "설악산",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "아차산",
+          "entity_rank": 2,
+          "matches_overall": false
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "설악산",
+        "rank": 1,
+        "score": 172.4,
+        "consensus": 0.6899131635269788,
+        "consensus_pct": 69,
+        "mean_rate": 0.43333333333333335,
+        "min_rate": 0.2,
+        "max_rate": 0.6,
+        "spread": 0.39999999999999997,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.55,
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.6,
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "아차산",
+        "rank": 2,
+        "score": 135.3,
+        "consensus": 0.7226499018873853,
+        "consensus_pct": 72,
+        "mean_rate": 0.32499999999999996,
+        "min_rate": 0.2,
+        "max_rate": 0.4,
+        "spread": 0.2,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "덕유산",
+        "rank": 3,
+        "score": 107.1,
+        "consensus": 0.7399271694097243,
+        "consensus_pct": 74,
+        "mean_rate": 0.25833333333333336,
+        "min_rate": 0.2,
+        "max_rate": 0.4,
+        "spread": 0.2,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "북한산",
+        "rank": 4,
+        "score": 106.5,
+        "consensus": 0.6570654718797426,
+        "consensus_pct": 66,
+        "mean_rate": 0.3083333333333333,
+        "min_rate": 0.15,
+        "max_rate": 0.5,
+        "spread": 0.35,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.3,
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.3,
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.15,
+            "mentions": 3,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "한라산",
+        "rank": 5,
+        "score": 90.8,
+        "consensus": 0.54866453307578,
+        "consensus_pct": 55,
+        "mean_rate": 0.3,
+        "min_rate": 0.05,
+        "max_rate": 0.45,
+        "spread": 0.4,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.45,
+            "mentions": 9,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.05,
+            "mentions": 1,
+            "trials": 20
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "한라산",
+      "rank": 5,
+      "score": 90.8,
+      "consensus": 0.54866453307578,
+      "consensus_pct": 55,
+      "mean_rate": 0.3,
+      "min_rate": 0.05,
+      "max_rate": 0.45,
+      "spread": 0.4,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.35,
+          "mentions": 7,
+          "trials": 20
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.45,
+          "mentions": 9,
+          "trials": 20
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.35,
+          "mentions": 7,
+          "trials": 20
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.4,
+          "mentions": 8,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.05,
+          "mentions": 1,
+          "trials": 20
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "덕유산",
+      "rank": 3,
+      "score": 107.1,
+      "consensus": 0.7399271694097243,
+      "consensus_pct": 74,
+      "mean_rate": 0.25833333333333336,
+      "min_rate": 0.2,
+      "max_rate": 0.4,
+      "spread": 0.2,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.25,
+          "mentions": 5,
+          "trials": 20
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.4,
+          "mentions": 8,
+          "trials": 20
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.25,
+          "mentions": 5,
+          "trials": 20
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.25,
+          "mentions": 5,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.26,
+        "coverage": 7,
+        "top_pick": "설악산",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.35,
+        "top_pick_mentions": 7,
+        "agrees_with_majority": true,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.37,
+        "coverage": 8,
+        "top_pick": "설악산",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.55,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.47000000000000003,
+        "coverage": 8,
+        "top_pick": "설악산",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.6,
+        "top_pick_mentions": 12,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.30999999999999994,
+        "coverage": 8,
+        "top_pick": "설악산",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.5,
+        "top_pick_mentions": 10,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.34,
+        "coverage": 8,
+        "top_pick": "설악산",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.4,
+        "top_pick_mentions": 8,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.2,
+        "coverage": 8,
+        "top_pick": "아차산",
+        "top_pick_rank": 2,
+        "top_pick_rate": 0.4,
+        "top_pick_mentions": 8,
+        "agrees_with_majority": false,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          0.34087008071128694,
+          0.6338656910463873,
+          0.36129582063505,
+          0.2939723678960656,
+          -0.50709255283711
+        ],
+        [
+          0.34087008071128694,
+          1,
+          0.7901836773196717,
+          0.6080335103257679,
+          0.9386679716361956,
+          -0.01234661995811987
+        ],
+        [
+          0.6338656910463873,
+          0.7901836773196717,
+          1,
+          0.8464321404702522,
+          0.7702011922499276,
+          -0.45
+        ],
+        [
+          0.36129582063505,
+          0.6080335103257679,
+          0.8464321404702522,
+          1,
+          0.6882472016116853,
+          -0.5642880936468347
+        ],
+        [
+          0.2939723678960656,
+          0.9386679716361956,
+          0.7702011922499276,
+          0.6882472016116853,
+          1,
+          -0.24845199749997662
+        ],
+        [
+          -0.50709255283711,
+          -0.01234661995811987,
+          -0.45,
+          -0.5642880936468347,
+          -0.24845199749997662,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "덕유산",
+          "rank": 3,
+          "previous_rank": 5,
+          "delta": 2
+        },
+        {
+          "name": "내장산",
+          "rank": 7,
+          "previous_rank": 9,
+          "delta": 2
+        },
+        {
+          "name": "인왕산",
+          "rank": 6,
+          "previous_rank": 7,
+          "delta": 1
+        }
+      ],
+      "fallers": [
+        {
+          "name": "지리산",
+          "rank": 9,
+          "previous_rank": 6,
+          "delta": -3
+        },
+        {
+          "name": "북한산",
+          "rank": 4,
+          "previous_rank": 3,
+          "delta": -1
+        },
+        {
+          "name": "한라산",
+          "rank": 5,
+          "previous_rank": 4,
+          "delta": -1
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 116,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 55,
+          "share": 0.47413793103448276
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 26,
+          "share": 0.22413793103448276
+        },
+        {
+          "type": "community",
+          "label": "커뮤니티",
+          "count": 11,
+          "share": 0.09482758620689655
+        },
+        {
+          "type": "public",
+          "label": "공공",
+          "count": 10,
+          "share": 0.08620689655172414
+        },
+        {
+          "type": "directory",
+          "label": "리뷰 및 중개 플랫폼",
+          "count": 5,
+          "share": 0.04310344827586207
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 5,
+          "share": 0.04310344827586207
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 4,
+          "share": 0.034482758620689655
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 55,
+        "share": 0.47413793103448276
+      },
+      "top_named_type": {
+        "type": "portal",
+        "label": "포털",
+        "count": 26,
+        "share": 0.22413793103448276
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 15,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 5곳이 '설악산'을 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '한라산'(합의도 55%), 가장 고르게 불린 브랜드는 '덕유산'(74%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 5위→3위 '덕유산', 가장 많이 내린 브랜드는 6위→9위 '지리산'이에요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '포털'(22%)이에요.",
+      "'네이버 AI탭'은 '아차산'을 1위로 지목해 전체 1위 '설악산'과 갈렸어요."
+    ]
+  }
+}

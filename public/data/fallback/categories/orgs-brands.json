@@ -1,0 +1,1819 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "orgs-brands",
+    "name": "브랜드",
+    "emoji": "🏷️",
+    "parent": "조직",
+    "questions": 5,
+    "brands": 409,
+    "source_url": "https://www.genrank.com/ko-kr/c/orgs-brands"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "애플",
+      "name": "애플",
+      "score": 114.4,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "구글",
+      "name": "구글",
+      "score": 102.4,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "samsung-electronics-2",
+      "name": "Samsung Electronics",
+      "score": 82.1,
+      "previous_rank": 3,
+      "change": 0
+    },
+    {
+      "rank": 4,
+      "slug": "무신사-스탠다드",
+      "name": "무신사 스탠다드",
+      "score": 62.9,
+      "previous_rank": 4,
+      "change": 0
+    },
+    {
+      "rank": 5,
+      "slug": "samsung-2",
+      "name": "Samsung",
+      "score": 61.3,
+      "previous_rank": 5,
+      "change": 0
+    },
+    {
+      "rank": 6,
+      "slug": "올리브영",
+      "name": "올리브영",
+      "score": 56.7,
+      "previous_rank": 8,
+      "change": 2
+    },
+    {
+      "rank": 7,
+      "slug": "마이크로소프트",
+      "name": "마이크로소프트",
+      "score": 56.1,
+      "previous_rank": 7,
+      "change": 0
+    },
+    {
+      "rank": 8,
+      "slug": "현대자동차",
+      "name": "현대자동차",
+      "score": 54.2,
+      "previous_rank": 6,
+      "change": -2
+    },
+    {
+      "rank": 9,
+      "slug": "kt",
+      "name": "KT",
+      "score": 47.1,
+      "previous_rank": 9,
+      "change": 0
+    },
+    {
+      "rank": 10,
+      "slug": "아마존",
+      "name": "아마존",
+      "score": 44.8,
+      "previous_rank": 11,
+      "change": 1
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "애플",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "구글",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "Samsung Electronics",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "무신사 스탠다드",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "Samsung",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "올리브영",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "마이크로소프트",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "현대자동차",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "KT",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 173
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 52
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 31
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 25
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "아마존",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "쿠팡",
+        "current_rank": 12,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 20
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 12
+          }
+        ]
+      },
+      {
+        "name": "LG전자",
+        "current_rank": 13,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 21
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 18
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 13
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 20,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "애플",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "구글",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Samsung Electronics",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 2,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "무신사 스탠다드",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Samsung",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "올리브영",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 2,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "마이크로소프트",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "현대자동차",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 2,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 2,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "KT",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 2,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "아마존",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 2,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 11,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 6,
+        "move": ""
+      },
+      {
+        "rank": 27,
+        "domain": "forbeskorea.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 5,
+        "move": ""
+      },
+      {
+        "rank": 32,
+        "domain": "genrank.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 41,
+        "domain": "biz.chosun.com",
+        "type": "media",
+        "type_label": "언론",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 5,
+        "domain": "consumernews.co.kr",
+        "type": "media",
+        "type_label": "언론",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 6,
+        "domain": "energy-news.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 7,
+        "domain": "enetnews.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 8,
+        "domain": "goodmorningvietnam.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 9,
+        "domain": "kantar.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "cosmiannews.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 2,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 74,
+        "share": 0.6548672566371682
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 16,
+        "share": 0.1415929203539823
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 12,
+        "share": 0.10619469026548672
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 4,
+        "share": 0.035398230088495575
+      },
+      {
+        "type": "shopping",
+        "label": "쇼핑",
+        "count": 3,
+        "share": 0.02654867256637168
+      },
+      {
+        "type": "public",
+        "label": "공공",
+        "count": 3,
+        "share": 0.02654867256637168
+      },
+      {
+        "type": "reference",
+        "label": "참고 자료",
+        "count": 1,
+        "share": 0.008849557522123894
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 35,
+    "divergence_index": 65,
+    "grade": {
+      "code": "split",
+      "label": "크게 갈림",
+      "emoji": "⚡",
+      "desc": "AI 6곳이 서로 다른 브랜드를 밀었어요."
+    },
+    "top_pick_agreement": {
+      "agree": 2,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "애플",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "Samsung Electronics",
+          "entity_rank": 3,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "구글",
+          "entity_rank": 2,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "올리브영",
+          "entity_rank": 6,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "애플",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "Samsung Electronics",
+          "entity_rank": 3,
+          "matches_overall": false
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "애플",
+        "rank": 1,
+        "score": 114.4,
+        "consensus": 0.5757114052269063,
+        "consensus_pct": 58,
+        "mean_rate": 0.25833333333333336,
+        "min_rate": 0.2,
+        "max_rate": 0.5,
+        "spread": 0.3,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "구글",
+        "rank": 2,
+        "score": 102.4,
+        "consensus": 0.552786404500042,
+        "consensus_pct": 55,
+        "mean_rate": 0.25,
+        "min_rate": 0.2,
+        "max_rate": 0.5,
+        "spread": 0.3,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "Samsung Electronics",
+        "rank": 3,
+        "score": 82.1,
+        "consensus": 0.03175416344814597,
+        "consensus_pct": 3,
+        "mean_rate": 0.20000000000000004,
+        "min_rate": 0,
+        "max_rate": 0.55,
+        "spread": 0.55,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0,
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.55,
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0,
+            "mentions": 0,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.3,
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.1,
+            "mentions": 2,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "무신사 스탠다드",
+        "rank": 4,
+        "score": 62.9,
+        "consensus": 0.37469730513325594,
+        "consensus_pct": 37,
+        "mean_rate": 0.1416666666666667,
+        "min_rate": 0,
+        "max_rate": 0.25,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.05,
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.15,
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0,
+            "mentions": 0,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "Samsung",
+        "rank": 5,
+        "score": 61.3,
+        "consensus": 0.19960947032089416,
+        "consensus_pct": 20,
+        "mean_rate": 0.13333333333333336,
+        "min_rate": 0.05,
+        "max_rate": 0.35,
+        "spread": 0.3,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.15,
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.05,
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.05,
+            "mentions": 1,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.15,
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.05,
+            "mentions": 1,
+            "trials": 20
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "Samsung Electronics",
+      "rank": 3,
+      "score": 82.1,
+      "consensus": 0.03175416344814597,
+      "consensus_pct": 3,
+      "mean_rate": 0.20000000000000004,
+      "min_rate": 0,
+      "max_rate": 0.55,
+      "spread": 0.55,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0,
+          "mentions": 0,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.55,
+          "mentions": 11,
+          "trials": 20
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0,
+          "mentions": 0,
+          "trials": 20
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.3,
+          "mentions": 6,
+          "trials": 20
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.1,
+          "mentions": 2,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.25,
+          "mentions": 5,
+          "trials": 20
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "애플",
+      "rank": 1,
+      "score": 114.4,
+      "consensus": 0.5757114052269063,
+      "consensus_pct": 58,
+      "mean_rate": 0.25833333333333336,
+      "min_rate": 0.2,
+      "max_rate": 0.5,
+      "spread": 0.3,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.25,
+          "mentions": 5,
+          "trials": 20
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.5,
+          "mentions": 10,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.15000000000000002,
+        "coverage": 6,
+        "top_pick": "애플",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.2,
+        "top_pick_mentions": 4,
+        "agrees_with_majority": true,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.25000000000000006,
+        "coverage": 8,
+        "top_pick": "Samsung Electronics",
+        "top_pick_rank": 3,
+        "top_pick_rate": 0.55,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": false,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.22000000000000003,
+        "coverage": 7,
+        "top_pick": "구글",
+        "top_pick_rank": 2,
+        "top_pick_rate": 0.5,
+        "top_pick_mentions": 10,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.19,
+        "coverage": 8,
+        "top_pick": "올리브영",
+        "top_pick_rank": 6,
+        "top_pick_rate": 0.4,
+        "top_pick_mentions": 8,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.22999999999999998,
+        "coverage": 8,
+        "top_pick": "애플",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.5,
+        "top_pick_mentions": 10,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.14,
+        "coverage": 6,
+        "top_pick": "Samsung Electronics",
+        "top_pick_rank": 3,
+        "top_pick_rate": 0.25,
+        "top_pick_mentions": 5,
+        "agrees_with_majority": false,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          -0.11188085187968949,
+          0.38136919650127094,
+          -0.17722938923964168,
+          0.38136919650127094,
+          -0.2675213502386223
+        ],
+        [
+          -0.11188085187968949,
+          1,
+          -0.7830816530937226,
+          0.5458690071555382,
+          0.15404884978892905,
+          0.2942748266892533
+        ],
+        [
+          0.38136919650127094,
+          -0.7830816530937226,
+          1,
+          -0.4568249384504352,
+          0.054878048780487805,
+          0.024849034773521312
+        ],
+        [
+          -0.17722938923964168,
+          0.5458690071555382,
+          -0.4568249384504352,
+          1,
+          -0.01234661995811987,
+          0.2389984375776481
+        ],
+        [
+          0.38136919650127094,
+          0.15404884978892905,
+          0.054878048780487805,
+          -0.01234661995811987,
+          1,
+          0.12424517386760657
+        ],
+        [
+          -0.2675213502386223,
+          0.2942748266892533,
+          0.024849034773521312,
+          0.2389984375776481,
+          0.12424517386760657,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "올리브영",
+          "rank": 6,
+          "previous_rank": 8,
+          "delta": 2
+        },
+        {
+          "name": "아마존",
+          "rank": 10,
+          "previous_rank": 11,
+          "delta": 1
+        }
+      ],
+      "fallers": [
+        {
+          "name": "현대자동차",
+          "rank": 8,
+          "previous_rank": 6,
+          "delta": -2
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 113,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 74,
+          "share": 0.6548672566371682
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 16,
+          "share": 0.1415929203539823
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 12,
+          "share": 0.10619469026548672
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 4,
+          "share": 0.035398230088495575
+        },
+        {
+          "type": "shopping",
+          "label": "쇼핑",
+          "count": 3,
+          "share": 0.02654867256637168
+        },
+        {
+          "type": "public",
+          "label": "공공",
+          "count": 3,
+          "share": 0.02654867256637168
+        },
+        {
+          "type": "reference",
+          "label": "참고 자료",
+          "count": 1,
+          "share": 0.008849557522123894
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 74,
+        "share": 0.6548672566371682
+      },
+      "top_named_type": {
+        "type": "media",
+        "label": "언론",
+        "count": 16,
+        "share": 0.1415929203539823
+      },
+      "top_domain": {
+        "rank": 11,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 6,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 2곳이 '애플'을 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 'Samsung Electronics'(합의도 3%), 가장 고르게 불린 브랜드는 '애플'(58%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 8위→6위 '올리브영', 가장 많이 내린 브랜드는 6위→8위 '현대자동차'예요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '언론'(14%)이에요.",
+      "'네이버 AI 브리핑'은 'Samsung Electronics'를 1위로 지목해 전체 1위 '애플'과 갈렸어요."
+    ]
+  }
+}
