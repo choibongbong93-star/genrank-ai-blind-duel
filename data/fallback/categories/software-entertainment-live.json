@@ -1,0 +1,1825 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "software-entertainment-live",
+    "name": "라이브 스트리밍 플랫폼",
+    "emoji": "📺",
+    "parent": "소프트웨어 및 디지털 제품",
+    "questions": 4,
+    "brands": 52,
+    "source_url": "https://www.genrank.com/ko-kr/c/software-entertainment-live"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "치지직",
+      "name": "치지직",
+      "score": 314.5,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "soop",
+      "name": "SOOP",
+      "score": 238,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "youtube-live-2",
+      "name": "YouTube Live",
+      "score": 169.2,
+      "previous_rank": 3,
+      "change": 0
+    },
+    {
+      "rank": 4,
+      "slug": "youtube-2",
+      "name": "YouTube",
+      "score": 133.4,
+      "previous_rank": 4,
+      "change": 0
+    },
+    {
+      "rank": 5,
+      "slug": "틱톡-라이브",
+      "name": "틱톡 라이브",
+      "score": 92.2,
+      "previous_rank": 5,
+      "change": 0
+    },
+    {
+      "rank": 6,
+      "slug": "twitch-2",
+      "name": "Twitch",
+      "score": 64.7,
+      "previous_rank": 6,
+      "change": 0
+    },
+    {
+      "rank": 7,
+      "slug": "prism-live-studio",
+      "name": "PRISM Live Studio",
+      "score": 60.1,
+      "previous_rank": 7,
+      "change": 0
+    },
+    {
+      "rank": 8,
+      "slug": "instagram-live",
+      "name": "Instagram Live",
+      "score": 47.3,
+      "previous_rank": 8,
+      "change": 0
+    },
+    {
+      "rank": 9,
+      "slug": "tiktok-2",
+      "name": "TikTok",
+      "score": 33.1,
+      "previous_rank": 13,
+      "change": 4
+    },
+    {
+      "rank": 10,
+      "slug": "카메라파이-라이브",
+      "name": "카메라파이 라이브",
+      "score": 31.2,
+      "previous_rank": 9,
+      "change": -1
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "치지직",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "SOOP",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "YouTube Live",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "YouTube",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "틱톡 라이브",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "Twitch",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "PRISM Live Studio",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "Instagram Live",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 16
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 17
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 16
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "TikTok",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "카메라파이 라이브",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "BIGO LIVE",
+        "current_rank": 11,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 11
+          }
+        ]
+      },
+      {
+        "name": "아프리카TV",
+        "current_rank": 16,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 16
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 16,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "치지직",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 13,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 12,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 15,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 14,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "SOOP",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 10,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 9,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 15,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 13,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "YouTube Live",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 11,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 11,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 8,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "YouTube",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 9,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 6,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 8,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "틱톡 라이브",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 2,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 7,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Twitch",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 1,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 1,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "PRISM Live Studio",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 2,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 3,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Instagram Live",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 1,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 0,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 2,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "TikTok",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 1,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 1,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 2,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "카메라파이 라이브",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 0,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 2,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 0,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 16
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 10,
+        "move": ""
+      },
+      {
+        "rank": 2,
+        "domain": "bigo.tv",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 6,
+        "move": ""
+      },
+      {
+        "rank": 3,
+        "domain": "psdetector.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 6,
+        "move": ""
+      },
+      {
+        "rank": 43,
+        "domain": "youtube.com",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 5,
+        "move": ""
+      },
+      {
+        "rank": 51,
+        "domain": "namu.wiki",
+        "type": "reference",
+        "type_label": "참고 자료",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 6,
+        "domain": "blog.twitch.tv",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 72,
+        "domain": "en.wikipedia.org",
+        "type": "reference",
+        "type_label": "참고 자료",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 82,
+        "domain": "support.google.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 91,
+        "domain": "bzooryu.tistory.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 2,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "doto1.tistory.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 2,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 58,
+        "share": 0.5420560747663551
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 22,
+        "share": 0.205607476635514
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 10,
+        "share": 0.09345794392523364
+      },
+      {
+        "type": "reference",
+        "label": "참고 자료",
+        "count": 7,
+        "share": 0.06542056074766354
+      },
+      {
+        "type": "community",
+        "label": "커뮤니티",
+        "count": 3,
+        "share": 0.028037383177570093
+      },
+      {
+        "type": "directory",
+        "label": "리뷰 및 중개 플랫폼",
+        "count": 3,
+        "share": 0.028037383177570093
+      },
+      {
+        "type": "public",
+        "label": "공공",
+        "count": 2,
+        "share": 0.018691588785046728
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 2,
+        "share": 0.018691588785046728
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 77,
+    "divergence_index": 23,
+    "grade": {
+      "code": "mixed",
+      "label": "살짝 갈림",
+      "emoji": "🤔",
+      "desc": "AI마다 취향이 조금씩 달라요."
+    },
+    "top_pick_agreement": {
+      "agree": 5,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "SOOP",
+          "entity_rank": 2,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "치지직",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "치지직",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "치지직",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "치지직",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "치지직",
+          "entity_rank": 1,
+          "matches_overall": true
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "치지직",
+        "rank": 1,
+        "score": 314.5,
+        "consensus": 0.8959968382558238,
+        "consensus_pct": 90,
+        "mean_rate": 0.8958333333333334,
+        "min_rate": 0.75,
+        "max_rate": 1,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.8125,
+            "mentions": 13,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.75,
+            "mentions": 12,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "rate": 1,
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.9375,
+            "mentions": 15,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 1,
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.875,
+            "mentions": 14,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "name": "SOOP",
+        "rank": 2,
+        "score": 238,
+        "consensus": 0.7878094352627821,
+        "consensus_pct": 79,
+        "mean_rate": 0.8229166666666666,
+        "min_rate": 0.5625,
+        "max_rate": 1,
+        "spread": 0.4375,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 1,
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.625,
+            "mentions": 10,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5625,
+            "mentions": 9,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.9375,
+            "mentions": 15,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 1,
+            "mentions": 16,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.8125,
+            "mentions": 13,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "name": "YouTube Live",
+        "rank": 3,
+        "score": 169.2,
+        "consensus": 0.8428651597363228,
+        "consensus_pct": 84,
+        "mean_rate": 0.5625,
+        "min_rate": 0.5,
+        "max_rate": 0.6875,
+        "spread": 0.1875,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.6875,
+            "mentions": 11,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.6875,
+            "mentions": 11,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "name": "YouTube",
+        "rank": 4,
+        "score": 133.4,
+        "consensus": 0.81258610792647,
+        "consensus_pct": 81,
+        "mean_rate": 0.4583333333333333,
+        "min_rate": 0.3125,
+        "max_rate": 0.5625,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.5625,
+            "mentions": 9,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.375,
+            "mentions": 6,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.3125,
+            "mentions": 5,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.5,
+            "mentions": 8,
+            "trials": 16
+          }
+        ]
+      },
+      {
+        "name": "틱톡 라이브",
+        "rank": 5,
+        "score": 92.2,
+        "consensus": 0.4961088907313407,
+        "consensus_pct": 50,
+        "mean_rate": 0.3333333333333333,
+        "min_rate": 0.125,
+        "max_rate": 0.625,
+        "spread": 0.5,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.125,
+            "mentions": 2,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.375,
+            "mentions": 6,
+            "trials": 16
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.625,
+            "mentions": 10,
+            "trials": 16
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.4375,
+            "mentions": 7,
+            "trials": 16
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.1875,
+            "mentions": 3,
+            "trials": 16
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.25,
+            "mentions": 4,
+            "trials": 16
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "틱톡 라이브",
+      "rank": 5,
+      "score": 92.2,
+      "consensus": 0.4961088907313407,
+      "consensus_pct": 50,
+      "mean_rate": 0.3333333333333333,
+      "min_rate": 0.125,
+      "max_rate": 0.625,
+      "spread": 0.5,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.125,
+          "mentions": 2,
+          "trials": 16
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.375,
+          "mentions": 6,
+          "trials": 16
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.625,
+          "mentions": 10,
+          "trials": 16
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.4375,
+          "mentions": 7,
+          "trials": 16
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.1875,
+          "mentions": 3,
+          "trials": 16
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.25,
+          "mentions": 4,
+          "trials": 16
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "치지직",
+      "rank": 1,
+      "score": 314.5,
+      "consensus": 0.8959968382558238,
+      "consensus_pct": 90,
+      "mean_rate": 0.8958333333333334,
+      "min_rate": 0.75,
+      "max_rate": 1,
+      "spread": 0.25,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.8125,
+          "mentions": 13,
+          "trials": 16
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.75,
+          "mentions": 12,
+          "trials": 16
+        },
+        {
+          "surface_id": "claude",
+          "rate": 1,
+          "mentions": 16,
+          "trials": 16
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.9375,
+          "mentions": 15,
+          "trials": 16
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 1,
+          "mentions": 16,
+          "trials": 16
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.875,
+          "mentions": 14,
+          "trials": 16
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.5875,
+        "coverage": 8,
+        "top_pick": "SOOP",
+        "top_pick_rank": 2,
+        "top_pick_rate": 1,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.5625,
+        "coverage": 8,
+        "top_pick": "치지직",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.75,
+        "top_pick_mentions": 12,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.65,
+        "coverage": 8,
+        "top_pick": "치지직",
+        "top_pick_rank": 1,
+        "top_pick_rate": 1,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.6625,
+        "coverage": 7,
+        "top_pick": "치지직",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.9375,
+        "top_pick_mentions": 15,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.6375,
+        "coverage": 8,
+        "top_pick": "치지직",
+        "top_pick_rank": 1,
+        "top_pick_rate": 1,
+        "top_pick_mentions": 16,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.5875,
+        "coverage": 8,
+        "top_pick": "치지직",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.875,
+        "top_pick_mentions": 14,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          0.7831893756568048,
+          0.2242465426740479,
+          0.7636503885656767,
+          0.9146341463414634,
+          0.774390243902439
+        ],
+        [
+          0.7831893756568048,
+          1,
+          0.4910267673844362,
+          0.8982196964349443,
+          0.8675328468813838,
+          0.9157291161525718
+        ],
+        [
+          0.2242465426740479,
+          0.4910267673844362,
+          1,
+          0.5421686746987951,
+          0.23030726004361676,
+          0.3939466290219761
+        ],
+        [
+          0.7636503885656767,
+          0.8982196964349443,
+          0.5421686746987951,
+          1,
+          0.884864735957054,
+          0.8242575622613653
+        ],
+        [
+          0.9146341463414634,
+          0.8675328468813838,
+          0.23030726004361676,
+          0.884864735957054,
+          1,
+          0.8902439024390244
+        ],
+        [
+          0.774390243902439,
+          0.9157291161525718,
+          0.3939466290219761,
+          0.8242575622613653,
+          0.8902439024390244,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "TikTok",
+          "rank": 9,
+          "previous_rank": 13,
+          "delta": 4
+        }
+      ],
+      "fallers": [
+        {
+          "name": "카메라파이 라이브",
+          "rank": 10,
+          "previous_rank": 9,
+          "delta": -1
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 107,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 58,
+          "share": 0.5420560747663551
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 22,
+          "share": 0.205607476635514
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 10,
+          "share": 0.09345794392523364
+        },
+        {
+          "type": "reference",
+          "label": "참고 자료",
+          "count": 7,
+          "share": 0.06542056074766354
+        },
+        {
+          "type": "community",
+          "label": "커뮤니티",
+          "count": 3,
+          "share": 0.028037383177570093
+        },
+        {
+          "type": "directory",
+          "label": "리뷰 및 중개 플랫폼",
+          "count": 3,
+          "share": 0.028037383177570093
+        },
+        {
+          "type": "public",
+          "label": "공공",
+          "count": 2,
+          "share": 0.018691588785046728
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 2,
+          "share": 0.018691588785046728
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 58,
+        "share": 0.5420560747663551
+      },
+      "top_named_type": {
+        "type": "portal",
+        "label": "포털",
+        "count": 22,
+        "share": 0.205607476635514
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 10,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 5곳이 '치지직'을 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '틱톡 라이브'(합의도 50%), 가장 고르게 불린 브랜드는 '치지직'(90%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 13위→9위 'TikTok', 가장 많이 내린 브랜드는 9위→10위 '카메라파이 라이브'예요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '포털'(21%)이에요.",
+      "'ChatGPT'는 'SOOP'를 1위로 지목해 전체 1위 '치지직'과 갈렸어요."
+    ]
+  }
+}

@@ -1,0 +1,1843 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "places-travel-attractions",
+    "name": "관광 명소",
+    "emoji": "🗼",
+    "parent": "장소 및 위치",
+    "questions": 6,
+    "brands": 667,
+    "source_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "n서울타워",
+      "name": "N서울타워",
+      "score": 122,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "국립중앙박물관",
+      "name": "국립중앙박물관",
+      "score": 90.8,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "서울숲",
+      "name": "서울숲",
+      "score": 80.7,
+      "previous_rank": 5,
+      "change": 2
+    },
+    {
+      "rank": 4,
+      "slug": "서울식물원",
+      "name": "서울식물원",
+      "score": 72,
+      "previous_rank": 4,
+      "change": 0
+    },
+    {
+      "rank": 5,
+      "slug": "에펠탑",
+      "name": "에펠탑",
+      "score": 71.1,
+      "previous_rank": 3,
+      "change": -2
+    },
+    {
+      "rank": 6,
+      "slug": "별마당-도서관-starfield-library",
+      "name": "별마당 도서관 (Starfield Library)",
+      "score": 66.4,
+      "previous_rank": 7,
+      "change": 1
+    },
+    {
+      "rank": 7,
+      "slug": "경복궁",
+      "name": "경복궁",
+      "score": 55.5,
+      "previous_rank": 6,
+      "change": -1
+    },
+    {
+      "rank": 8,
+      "slug": "낙산공원",
+      "name": "낙산공원",
+      "score": 54.3,
+      "previous_rank": 8,
+      "change": 0
+    },
+    {
+      "rank": 9,
+      "slug": "로마-콜로세움",
+      "name": "로마 콜로세움",
+      "score": 50.5,
+      "previous_rank": 9,
+      "change": 0
+    },
+    {
+      "rank": 10,
+      "slug": "타지마할",
+      "name": "타지마할",
+      "score": 50.3,
+      "previous_rank": 11,
+      "change": 1
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "N서울타워",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "국립중앙박물관",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "서울숲",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 28
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "서울식물원",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 20
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 24
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 17
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "에펠탑",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "별마당 도서관 (Starfield Library)",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "경복궁",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 41
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 30
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "낙산공원",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "로마 콜로세움",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "타지마할",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 17
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "제주",
+        "current_rank": 11,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 16
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 11
+          }
+        ]
+      },
+      {
+        "name": "만리장성",
+        "current_rank": 12,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 12
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 24,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "N서울타워",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "국립중앙박물관",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 2,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "서울숲",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 2,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 2,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "서울식물원",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 1,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 9,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "에펠탑",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 0,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "별마당 도서관 (Starfield Library)",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 2,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "경복궁",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 1,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 9,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "낙산공원",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 0,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "로마 콜로세움",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 1,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "타지마할",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 2,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 24
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 12,
+        "move": ""
+      },
+      {
+        "rank": 2,
+        "domain": "kr.trip.com",
+        "type": "directory",
+        "type_label": "리뷰 및 중개 플랫폼",
+        "responses": 7,
+        "move": ""
+      },
+      {
+        "rank": 32,
+        "domain": "youtube.com",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 6,
+        "move": ""
+      },
+      {
+        "rank": 4,
+        "domain": "tourtoctoc.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 5,
+        "move": ""
+      },
+      {
+        "rank": 52,
+        "domain": "map.naver.com",
+        "type": "directory",
+        "type_label": "리뷰 및 중개 플랫폼",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 62,
+        "domain": "place.naver.com",
+        "type": "directory",
+        "type_label": "리뷰 및 중개 플랫폼",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 7,
+        "domain": "kkday.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 8,
+        "domain": "korean.visitseoul.net",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 93,
+        "domain": "kr.hotels.com",
+        "type": "directory",
+        "type_label": "리뷰 및 중개 플랫폼",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "access.visitkorea.or.kr",
+        "type": "public",
+        "type_label": "공공",
+        "responses": 2,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 70,
+        "share": 0.5
+      },
+      {
+        "type": "directory",
+        "label": "리뷰 및 중개 플랫폼",
+        "count": 24,
+        "share": 0.17142857142857143
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 23,
+        "share": 0.16428571428571428
+      },
+      {
+        "type": "public",
+        "label": "공공",
+        "count": 11,
+        "share": 0.07857142857142857
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 6,
+        "share": 0.04285714285714286
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 3,
+        "share": 0.02142857142857143
+      },
+      {
+        "type": "community",
+        "label": "커뮤니티",
+        "count": 2,
+        "share": 0.014285714285714285
+      },
+      {
+        "type": "reference",
+        "label": "참고 자료",
+        "count": 1,
+        "share": 0.007142857142857143
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 45,
+    "divergence_index": 55,
+    "grade": {
+      "code": "split",
+      "label": "크게 갈림",
+      "emoji": "⚡",
+      "desc": "AI 6곳이 서로 다른 브랜드를 밀었어요."
+    },
+    "top_pick_agreement": {
+      "agree": 5,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "N서울타워",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "서울숲",
+          "entity_rank": 3,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "N서울타워",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "N서울타워",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "N서울타워",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "N서울타워",
+          "entity_rank": 1,
+          "matches_overall": true
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "N서울타워",
+        "rank": 1,
+        "score": 122,
+        "consensus": 0.593442185909129,
+        "consensus_pct": 59,
+        "mean_rate": 0.3055555555555555,
+        "min_rate": 0.16666666666666666,
+        "max_rate": 0.5,
+        "spread": 0.33333333333333337,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.4166666666666667,
+            "mentions": 10,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.3333333333333333,
+            "mentions": 8,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.5,
+            "mentions": 12,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.25,
+            "mentions": 6,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "국립중앙박물관",
+        "rank": 2,
+        "score": 90.8,
+        "consensus": 0.6559895419231092,
+        "consensus_pct": 66,
+        "mean_rate": 0.18055555555555555,
+        "min_rate": 0.08333333333333333,
+        "max_rate": 0.25,
+        "spread": 0.16666666666666669,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.25,
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.125,
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.20833333333333334,
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.08333333333333333,
+            "mentions": 2,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "서울숲",
+        "rank": 3,
+        "score": 80.7,
+        "consensus": 0.28418110236256255,
+        "consensus_pct": 28,
+        "mean_rate": 0.1527777777777778,
+        "min_rate": 0,
+        "max_rate": 0.2916666666666667,
+        "spread": 0.2916666666666667,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.08333333333333333,
+            "mentions": 2,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.2916666666666667,
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.2916666666666667,
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.08333333333333333,
+            "mentions": 2,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0,
+            "mentions": 0,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "서울식물원",
+        "rank": 4,
+        "score": 72,
+        "consensus": 0.235801073018288,
+        "consensus_pct": 24,
+        "mean_rate": 0.17361111111111113,
+        "min_rate": 0,
+        "max_rate": 0.375,
+        "spread": 0.375,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.041666666666666664,
+            "mentions": 1,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.2916666666666667,
+            "mentions": 7,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.20833333333333334,
+            "mentions": 5,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.125,
+            "mentions": 3,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.375,
+            "mentions": 9,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0,
+            "mentions": 0,
+            "trials": 24
+          }
+        ]
+      },
+      {
+        "name": "에펠탑",
+        "rank": 5,
+        "score": 71.1,
+        "consensus": 0.4849212463622873,
+        "consensus_pct": 48,
+        "mean_rate": 0.14583333333333331,
+        "min_rate": 0,
+        "max_rate": 0.25,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0,
+            "mentions": 0,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 6,
+            "trials": 24
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.16666666666666666,
+            "mentions": 4,
+            "trials": 24
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.125,
+            "mentions": 3,
+            "trials": 24
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "서울식물원",
+      "rank": 4,
+      "score": 72,
+      "consensus": 0.235801073018288,
+      "consensus_pct": 24,
+      "mean_rate": 0.17361111111111113,
+      "min_rate": 0,
+      "max_rate": 0.375,
+      "spread": 0.375,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.041666666666666664,
+          "mentions": 1,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.2916666666666667,
+          "mentions": 7,
+          "trials": 24
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.20833333333333334,
+          "mentions": 5,
+          "trials": 24
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.125,
+          "mentions": 3,
+          "trials": 24
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.375,
+          "mentions": 9,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0,
+          "mentions": 0,
+          "trials": 24
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "국립중앙박물관",
+      "rank": 2,
+      "score": 90.8,
+      "consensus": 0.6559895419231092,
+      "consensus_pct": 66,
+      "mean_rate": 0.18055555555555555,
+      "min_rate": 0.08333333333333333,
+      "max_rate": 0.25,
+      "spread": 0.16666666666666669,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.16666666666666666,
+          "mentions": 4,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.25,
+          "mentions": 6,
+          "trials": 24
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.25,
+          "mentions": 6,
+          "trials": 24
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.125,
+          "mentions": 3,
+          "trials": 24
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.20833333333333334,
+          "mentions": 5,
+          "trials": 24
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.08333333333333333,
+          "mentions": 2,
+          "trials": 24
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.09166666666666666,
+        "coverage": 7,
+        "top_pick": "N서울타워",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.16666666666666666,
+        "top_pick_mentions": 4,
+        "agrees_with_majority": true,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.25,
+        "coverage": 7,
+        "top_pick": "서울숲",
+        "top_pick_rank": 3,
+        "top_pick_rate": 0.2916666666666667,
+        "top_pick_mentions": 7,
+        "agrees_with_majority": false,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.2666666666666667,
+        "coverage": 8,
+        "top_pick": "N서울타워",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.4166666666666667,
+        "top_pick_mentions": 10,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.18333333333333332,
+        "coverage": 8,
+        "top_pick": "N서울타워",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.3333333333333333,
+        "top_pick_mentions": 8,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.2666666666666667,
+        "coverage": 8,
+        "top_pick": "N서울타워",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.5,
+        "top_pick_mentions": 12,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.09166666666666666,
+        "coverage": 5,
+        "top_pick": "N서울타워",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.25,
+        "top_pick_mentions": 6,
+        "agrees_with_majority": true,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          -0.27607881518711636,
+          0.3681050869161552,
+          0.26943012562182533,
+          0.18294043331615056,
+          0.13126025510803613
+        ],
+        [
+          -0.27607881518711636,
+          1,
+          0.4573170731707317,
+          -0.24227915096406857,
+          -0.49091810693507787,
+          -0.49076843677704596
+        ],
+        [
+          0.3681050869161552,
+          0.4573170731707317,
+          1,
+          -0.044630369914433685,
+          0.06666789106525749,
+          0.2609148651219738
+        ],
+        [
+          0.26943012562182533,
+          -0.24227915096406857,
+          -0.044630369914433685,
+          1,
+          0,
+          0.06495698024616309
+        ],
+        [
+          0.18294043331615056,
+          -0.49091810693507787,
+          0.06666789106525749,
+          0,
+          1,
+          0.3766580446489221
+        ],
+        [
+          0.13126025510803613,
+          -0.49076843677704596,
+          0.2609148651219738,
+          0.06495698024616309,
+          0.3766580446489221,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "서울숲",
+          "rank": 3,
+          "previous_rank": 5,
+          "delta": 2
+        },
+        {
+          "name": "별마당 도서관 (Starfield Library)",
+          "rank": 6,
+          "previous_rank": 7,
+          "delta": 1
+        },
+        {
+          "name": "타지마할",
+          "rank": 10,
+          "previous_rank": 11,
+          "delta": 1
+        }
+      ],
+      "fallers": [
+        {
+          "name": "에펠탑",
+          "rank": 5,
+          "previous_rank": 3,
+          "delta": -2
+        },
+        {
+          "name": "경복궁",
+          "rank": 7,
+          "previous_rank": 6,
+          "delta": -1
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 140,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 70,
+          "share": 0.5
+        },
+        {
+          "type": "directory",
+          "label": "리뷰 및 중개 플랫폼",
+          "count": 24,
+          "share": 0.17142857142857143
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 23,
+          "share": 0.16428571428571428
+        },
+        {
+          "type": "public",
+          "label": "공공",
+          "count": 11,
+          "share": 0.07857142857142857
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 6,
+          "share": 0.04285714285714286
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 3,
+          "share": 0.02142857142857143
+        },
+        {
+          "type": "community",
+          "label": "커뮤니티",
+          "count": 2,
+          "share": 0.014285714285714285
+        },
+        {
+          "type": "reference",
+          "label": "참고 자료",
+          "count": 1,
+          "share": 0.007142857142857143
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 70,
+        "share": 0.5
+      },
+      "top_named_type": {
+        "type": "directory",
+        "label": "리뷰 및 중개 플랫폼",
+        "count": 24,
+        "share": 0.17142857142857143
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 12,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 5곳이 'N서울타워'를 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '서울식물원'(합의도 24%), 가장 고르게 불린 브랜드는 '국립중앙박물관'(66%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 5위→3위 '서울숲', 가장 많이 내린 브랜드는 3위→5위 '에펠탑'이에요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '리뷰 및 중개 플랫폼'(17%)이에요.",
+      "'네이버 AI 브리핑'은 '서울숲'을 1위로 지목해 전체 1위 'N서울타워'와 갈렸어요."
+    ]
+  }
+}

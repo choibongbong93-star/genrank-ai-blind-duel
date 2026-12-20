@@ -1,0 +1,1793 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "services-restaurant-brands",
+    "name": "외식 프랜차이즈",
+    "emoji": "🍔",
+    "parent": "서비스",
+    "questions": 8,
+    "brands": 236,
+    "source_url": "https://www.genrank.com/ko-kr/c/services-restaurant-brands"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "맘스터치",
+      "name": "맘스터치",
+      "score": 111,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "샐러디",
+      "name": "샐러디",
+      "score": 92.7,
+      "previous_rank": 4,
+      "change": 2
+    },
+    {
+      "rank": 3,
+      "slug": "버거킹",
+      "name": "버거킹",
+      "score": 92.4,
+      "previous_rank": 2,
+      "change": -1
+    },
+    {
+      "rank": 4,
+      "slug": "동대문-엽기떡볶이",
+      "name": "동대문 엽기떡볶이",
+      "score": 89.4,
+      "previous_rank": 3,
+      "change": -1
+    },
+    {
+      "rank": 5,
+      "slug": "bbq",
+      "name": "BBQ",
+      "score": 87.6,
+      "previous_rank": 6,
+      "change": 1
+    },
+    {
+      "rank": 6,
+      "slug": "bhc",
+      "name": "bhc",
+      "score": 86.1,
+      "previous_rank": 5,
+      "change": -1
+    },
+    {
+      "rank": 7,
+      "slug": "탕화쿵푸마라탕",
+      "name": "탕화쿵푸마라탕",
+      "score": 85,
+      "previous_rank": 7,
+      "change": 0
+    },
+    {
+      "rank": 8,
+      "slug": "교촌치킨",
+      "name": "교촌치킨",
+      "score": 79.2,
+      "previous_rank": 8,
+      "change": 0
+    },
+    {
+      "rank": 9,
+      "slug": "신전떡볶이",
+      "name": "신전떡볶이",
+      "score": 77.2,
+      "previous_rank": 9,
+      "change": 0
+    },
+    {
+      "rank": 10,
+      "slug": "파파존스",
+      "name": "파파존스",
+      "score": 71.8,
+      "previous_rank": 10,
+      "change": 0
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "맘스터치",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "샐러디",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "버거킹",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "동대문 엽기떡볶이",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "BBQ",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "bhc",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "탕화쿵푸마라탕",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "교촌치킨",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "신전떡볶이",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "파파존스",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "가장맛있는족발",
+        "current_rank": 12,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 12
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 32,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "맘스터치",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "샐러디",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "버거킹",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "동대문 엽기떡볶이",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "BBQ",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 1,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "bhc",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "탕화쿵푸마라탕",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 0,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "교촌치킨",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "신전떡볶이",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "파파존스",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 1,
+            "trials": 32
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 15,
+        "move": ""
+      },
+      {
+        "rank": 2,
+        "domain": "genrank.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 7,
+        "move": "▲2"
+      },
+      {
+        "rank": 3,
+        "domain": "a-ha.io",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 6,
+        "move": "▼1"
+      },
+      {
+        "rank": 4,
+        "domain": "fchamall.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 6,
+        "move": "▲6"
+      },
+      {
+        "rank": 5,
+        "domain": "news.nate.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 3,
+        "move": "신규"
+      },
+      {
+        "rank": 6,
+        "domain": "news2day.co.kr",
+        "type": "media",
+        "type_label": "언론",
+        "responses": 3,
+        "move": "신규"
+      },
+      {
+        "rank": 7,
+        "domain": "jumpo.shop",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 8,
+        "domain": "rankmoa.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": "신규"
+      },
+      {
+        "rank": 9,
+        "domain": "the-edit.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": "신규"
+      },
+      {
+        "rank": 10,
+        "domain": "cafe.daum.net",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 2,
+        "move": "신규"
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 80,
+        "share": 0.5517241379310345
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 22,
+        "share": 0.15172413793103448
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 16,
+        "share": 0.1103448275862069
+      },
+      {
+        "type": "community",
+        "label": "커뮤니티",
+        "count": 14,
+        "share": 0.09655172413793103
+      },
+      {
+        "type": "public",
+        "label": "공공",
+        "count": 6,
+        "share": 0.041379310344827586
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 4,
+        "share": 0.027586206896551724
+      },
+      {
+        "type": "directory",
+        "label": "리뷰 및 중개 플랫폼",
+        "count": 3,
+        "share": 0.020689655172413793
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 76,
+    "divergence_index": 24,
+    "grade": {
+      "code": "mixed",
+      "label": "살짝 갈림",
+      "emoji": "🤔",
+      "desc": "AI마다 취향이 조금씩 달라요."
+    },
+    "top_pick_agreement": {
+      "agree": 5,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "맘스터치",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "맘스터치",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "맘스터치",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "맘스터치",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "맘스터치",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "BBQ",
+          "entity_rank": 5,
+          "matches_overall": false
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "맘스터치",
+        "rank": 1,
+        "score": 111,
+        "consensus": 0.8064145016597244,
+        "consensus_pct": 81,
+        "mean_rate": 0.203125,
+        "min_rate": 0.125,
+        "max_rate": 0.25,
+        "spread": 0.125,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.1875,
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "샐러디",
+        "rank": 2,
+        "score": 92.7,
+        "consensus": 0.6598493284750963,
+        "consensus_pct": 66,
+        "mean_rate": 0.11458333333333333,
+        "min_rate": 0.03125,
+        "max_rate": 0.15625,
+        "spread": 0.125,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.15625,
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.03125,
+            "mentions": 1,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "버거킹",
+        "rank": 3,
+        "score": 92.4,
+        "consensus": 1,
+        "consensus_pct": 100,
+        "mean_rate": 0.125,
+        "min_rate": 0.125,
+        "max_rate": 0.125,
+        "spread": 0,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "동대문 엽기떡볶이",
+        "rank": 4,
+        "score": 89.4,
+        "consensus": 0.6598493284750963,
+        "consensus_pct": 66,
+        "mean_rate": 0.11458333333333333,
+        "min_rate": 0.03125,
+        "max_rate": 0.15625,
+        "spread": 0.125,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.15625,
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.03125,
+            "mentions": 1,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "BBQ",
+        "rank": 5,
+        "score": 87.6,
+        "consensus": 0.6598493284750963,
+        "consensus_pct": 66,
+        "mean_rate": 0.11458333333333333,
+        "min_rate": 0.03125,
+        "max_rate": 0.15625,
+        "spread": 0.125,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.03125,
+            "mentions": 1,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.15625,
+            "mentions": 5,
+            "trials": 32
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "샐러디",
+      "rank": 2,
+      "score": 92.7,
+      "consensus": 0.6598493284750963,
+      "consensus_pct": 66,
+      "mean_rate": 0.11458333333333333,
+      "min_rate": 0.03125,
+      "max_rate": 0.15625,
+      "spread": 0.125,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.15625,
+          "mentions": 5,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.03125,
+          "mentions": 1,
+          "trials": 32
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "버거킹",
+      "rank": 3,
+      "score": 92.4,
+      "consensus": 1,
+      "consensus_pct": 100,
+      "mean_rate": 0.125,
+      "min_rate": 0.125,
+      "max_rate": 0.125,
+      "spread": 0,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.14375,
+        "coverage": 8,
+        "top_pick": "맘스터치",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.1875,
+        "top_pick_mentions": 6,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.15,
+        "coverage": 8,
+        "top_pick": "맘스터치",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.25,
+        "top_pick_mentions": 8,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.15,
+        "coverage": 8,
+        "top_pick": "맘스터치",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.21875,
+        "top_pick_mentions": 7,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.125,
+        "coverage": 8,
+        "top_pick": "맘스터치",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.21875,
+        "top_pick_mentions": 7,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.14375,
+        "coverage": 8,
+        "top_pick": "맘스터치",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.21875,
+        "top_pick_mentions": 7,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.09375,
+        "coverage": 7,
+        "top_pick": "BBQ",
+        "top_pick_rank": 5,
+        "top_pick_rate": 0.15625,
+        "top_pick_mentions": 5,
+        "agrees_with_majority": false,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          0.6666666666666666,
+          0.14285714285714285,
+          0.629940788348712,
+          0.629940788348712,
+          0.17118419700436516
+        ],
+        [
+          0.6666666666666666,
+          1,
+          0.5714285714285714,
+          0.7559289460184544,
+          0.7559289460184544,
+          0.08559209850218258
+        ],
+        [
+          0.14285714285714285,
+          0.5714285714285714,
+          1,
+          0.5669467095138409,
+          0.5669467095138409,
+          -0.04279604925109129
+        ],
+        [
+          0.629940788348712,
+          0.7559289460184544,
+          0.5669467095138409,
+          1,
+          0.5,
+          -0.28306925853614895
+        ],
+        [
+          0.629940788348712,
+          0.7559289460184544,
+          0.5669467095138409,
+          0.5,
+          1,
+          0.4529108136578383
+        ],
+        [
+          0.17118419700436516,
+          0.08559209850218258,
+          -0.04279604925109129,
+          -0.28306925853614895,
+          0.4529108136578383,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "샐러디",
+          "rank": 2,
+          "previous_rank": 4,
+          "delta": 2
+        },
+        {
+          "name": "BBQ",
+          "rank": 5,
+          "previous_rank": 6,
+          "delta": 1
+        }
+      ],
+      "fallers": [
+        {
+          "name": "버거킹",
+          "rank": 3,
+          "previous_rank": 2,
+          "delta": -1
+        },
+        {
+          "name": "동대문 엽기떡볶이",
+          "rank": 4,
+          "previous_rank": 3,
+          "delta": -1
+        },
+        {
+          "name": "bhc",
+          "rank": 6,
+          "previous_rank": 5,
+          "delta": -1
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 145,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 80,
+          "share": 0.5517241379310345
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 22,
+          "share": 0.15172413793103448
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 16,
+          "share": 0.1103448275862069
+        },
+        {
+          "type": "community",
+          "label": "커뮤니티",
+          "count": 14,
+          "share": 0.09655172413793103
+        },
+        {
+          "type": "public",
+          "label": "공공",
+          "count": 6,
+          "share": 0.041379310344827586
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 4,
+          "share": 0.027586206896551724
+        },
+        {
+          "type": "directory",
+          "label": "리뷰 및 중개 플랫폼",
+          "count": 3,
+          "share": 0.020689655172413793
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 80,
+        "share": 0.5517241379310345
+      },
+      "top_named_type": {
+        "type": "portal",
+        "label": "포털",
+        "count": 22,
+        "share": 0.15172413793103448
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 15,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 5곳이 '맘스터치'를 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '샐러디'(합의도 66%), 가장 고르게 불린 브랜드는 '버거킹'(100%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 4위→2위 '샐러디', 가장 많이 내린 브랜드는 2위→3위 '버거킹'이에요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '포털'(15%)이에요.",
+      "'네이버 AI탭'은 'BBQ'를 1위로 지목해 전체 1위 '맘스터치'와 갈렸어요."
+    ]
+  }
+}

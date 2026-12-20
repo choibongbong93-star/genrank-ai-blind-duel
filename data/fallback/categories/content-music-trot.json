@@ -1,0 +1,1795 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "content-music-trot",
+    "name": "트로트",
+    "emoji": "🎤",
+    "parent": "콘텐츠 및 미디어",
+    "questions": 5,
+    "brands": 114,
+    "source_url": "https://www.genrank.com/ko-kr/c/content-music-trot"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "송가인",
+      "name": "송가인",
+      "score": 198.7,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "임영웅",
+      "name": "임영웅",
+      "score": 191.8,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "장윤정",
+      "name": "장윤정",
+      "score": 162,
+      "previous_rank": 3,
+      "change": 0
+    },
+    {
+      "rank": 4,
+      "slug": "이찬원",
+      "name": "이찬원",
+      "score": 130.8,
+      "previous_rank": 4,
+      "change": 0
+    },
+    {
+      "rank": 5,
+      "slug": "박지현",
+      "name": "박지현",
+      "score": 111.9,
+      "previous_rank": 5,
+      "change": 0
+    },
+    {
+      "rank": 6,
+      "slug": "전유진",
+      "name": "전유진",
+      "score": 100.9,
+      "previous_rank": 6,
+      "change": 0
+    },
+    {
+      "rank": 7,
+      "slug": "김다현",
+      "name": "김다현",
+      "score": 92.1,
+      "previous_rank": 9,
+      "change": 2
+    },
+    {
+      "rank": 8,
+      "slug": "영탁",
+      "name": "영탁",
+      "score": 84.6,
+      "previous_rank": 7,
+      "change": -1
+    },
+    {
+      "rank": 9,
+      "slug": "남진",
+      "name": "남진",
+      "score": 81.1,
+      "previous_rank": 8,
+      "change": -1
+    },
+    {
+      "rank": 10,
+      "slug": "주현미",
+      "name": "주현미",
+      "score": 78.9,
+      "previous_rank": 10,
+      "change": 0
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "송가인",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "임영웅",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "장윤정",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "이찬원",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "박지현",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "전유진",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "김다현",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "영탁",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "남진",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "주현미",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "김용빈 (트로트 가수)",
+        "current_rank": 11,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 11
+          }
+        ]
+      },
+      {
+        "name": "성리",
+        "current_rank": 12,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 12
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 20,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "송가인",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 13,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 13,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 7,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "임영웅",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 7,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "장윤정",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 9,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "이찬원",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 8,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "박지현",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 9,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "전유진",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "김다현",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "영탁",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 5,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "남진",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "주현미",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 5,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 6,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 20
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 12,
+        "move": ""
+      },
+      {
+        "rank": 2,
+        "domain": "youtube.com",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 9,
+        "move": ""
+      },
+      {
+        "rank": 3,
+        "domain": "genrank.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 4,
+        "domain": "sportsworldi.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 5,
+        "domain": "spotvnews.co.kr",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 62,
+        "domain": "a-ha.io",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 2,
+        "move": ""
+      },
+      {
+        "rank": 72,
+        "domain": "fanmaum.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 2,
+        "move": ""
+      },
+      {
+        "rank": 8,
+        "domain": "jemin.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 2,
+        "move": ""
+      },
+      {
+        "rank": 9,
+        "domain": "mt.co.kr",
+        "type": "media",
+        "type_label": "언론",
+        "responses": 2,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "news1.kr",
+        "type": "media",
+        "type_label": "언론",
+        "responses": 2,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 44,
+        "share": 0.4835164835164835
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 20,
+        "share": 0.21978021978021978
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 14,
+        "share": 0.15384615384615385
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 10,
+        "share": 0.10989010989010989
+      },
+      {
+        "type": "community",
+        "label": "커뮤니티",
+        "count": 3,
+        "share": 0.03296703296703297
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 77,
+    "divergence_index": 23,
+    "grade": {
+      "code": "mixed",
+      "label": "살짝 갈림",
+      "emoji": "🤔",
+      "desc": "AI마다 취향이 조금씩 달라요."
+    },
+    "top_pick_agreement": {
+      "agree": 4,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "송가인",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "송가인",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "임영웅",
+          "entity_rank": 2,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "송가인",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "송가인",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "장윤정",
+          "entity_rank": 3,
+          "matches_overall": false
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "송가인",
+        "rank": 1,
+        "score": 198.7,
+        "consensus": 0.804791114762315,
+        "consensus_pct": 80,
+        "mean_rate": 0.5416666666666666,
+        "min_rate": 0.35,
+        "max_rate": 0.65,
+        "spread": 0.30000000000000004,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.65,
+            "mentions": 13,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.65,
+            "mentions": 13,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.6,
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "임영웅",
+        "rank": 2,
+        "score": 191.8,
+        "consensus": 0.8198280370722941,
+        "consensus_pct": 82,
+        "mean_rate": 0.49166666666666664,
+        "min_rate": 0.35,
+        "max_rate": 0.6,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.6,
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.55,
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.55,
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "장윤정",
+        "rank": 3,
+        "score": 162,
+        "consensus": 0.8202289339305334,
+        "consensus_pct": 82,
+        "mean_rate": 0.4750000000000001,
+        "min_rate": 0.35,
+        "max_rate": 0.6,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.6,
+            "mentions": 12,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.55,
+            "mentions": 11,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.45,
+            "mentions": 9,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "이찬원",
+        "rank": 4,
+        "score": 130.8,
+        "consensus": 0.8637633140971734,
+        "consensus_pct": 86,
+        "mean_rate": 0.39166666666666666,
+        "min_rate": 0.35,
+        "max_rate": 0.5,
+        "spread": 0.15000000000000002,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.35,
+            "mentions": 7,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          }
+        ]
+      },
+      {
+        "name": "박지현",
+        "rank": 5,
+        "score": 111.9,
+        "consensus": 0.527993264957487,
+        "consensus_pct": 53,
+        "mean_rate": 0.3083333333333333,
+        "min_rate": 0.15,
+        "max_rate": 0.5,
+        "spread": 0.35,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.15,
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.4,
+            "mentions": 8,
+            "trials": 20
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.5,
+            "mentions": 10,
+            "trials": 20
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.45,
+            "mentions": 9,
+            "trials": 20
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.15,
+            "mentions": 3,
+            "trials": 20
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.2,
+            "mentions": 4,
+            "trials": 20
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "박지현",
+      "rank": 5,
+      "score": 111.9,
+      "consensus": 0.527993264957487,
+      "consensus_pct": 53,
+      "mean_rate": 0.3083333333333333,
+      "min_rate": 0.15,
+      "max_rate": 0.5,
+      "spread": 0.35,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.15,
+          "mentions": 3,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.4,
+          "mentions": 8,
+          "trials": 20
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.5,
+          "mentions": 10,
+          "trials": 20
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.45,
+          "mentions": 9,
+          "trials": 20
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.15,
+          "mentions": 3,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.2,
+          "mentions": 4,
+          "trials": 20
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "이찬원",
+      "rank": 4,
+      "score": 130.8,
+      "consensus": 0.8637633140971734,
+      "consensus_pct": 86,
+      "mean_rate": 0.39166666666666666,
+      "min_rate": 0.35,
+      "max_rate": 0.5,
+      "spread": 0.15000000000000002,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.35,
+          "mentions": 7,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.5,
+          "mentions": 10,
+          "trials": 20
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.35,
+          "mentions": 7,
+          "trials": 20
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.4,
+          "mentions": 8,
+          "trials": 20
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.35,
+          "mentions": 7,
+          "trials": 20
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.4,
+          "mentions": 8,
+          "trials": 20
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.38,
+        "coverage": 8,
+        "top_pick": "송가인",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.5,
+        "top_pick_mentions": 10,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.48999999999999994,
+        "coverage": 8,
+        "top_pick": "송가인",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.65,
+        "top_pick_mentions": 13,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.4600000000000001,
+        "coverage": 8,
+        "top_pick": "임영웅",
+        "top_pick_rank": 2,
+        "top_pick_rate": 0.6,
+        "top_pick_mentions": 12,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.53,
+        "coverage": 8,
+        "top_pick": "송가인",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.65,
+        "top_pick_mentions": 13,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.43999999999999995,
+        "coverage": 8,
+        "top_pick": "송가인",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.6,
+        "top_pick_mentions": 12,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.35,
+        "coverage": 8,
+        "top_pick": "장윤정",
+        "top_pick_rank": 3,
+        "top_pick_rate": 0.45,
+        "top_pick_mentions": 9,
+        "agrees_with_majority": false,
+        "lean": "narrow",
+        "lean_label": "아껴 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          0.700054693909526,
+          0.08125634840021284,
+          0.7730206825239259,
+          0.834371530343285,
+          0.8563169023714737
+        ],
+        [
+          0.700054693909526,
+          1,
+          0.37341772151898733,
+          0.4969806954704263,
+          0.5466787650174689,
+          0.5126582278481012
+        ],
+        [
+          0.08125634840021284,
+          0.37341772151898733,
+          1,
+          0.09318388040070492,
+          0.4100090737631017,
+          0.012658227848101266
+        ],
+        [
+          0.7730206825239259,
+          0.4969806954704263,
+          0.09318388040070492,
+          1,
+          0.5975609756097561,
+          0.416221332456482
+        ],
+        [
+          0.834371530343285,
+          0.5466787650174689,
+          0.4100090737631017,
+          0.5975609756097561,
+          1,
+          0.7641078192857804
+        ],
+        [
+          0.8563169023714737,
+          0.5126582278481012,
+          0.012658227848101266,
+          0.416221332456482,
+          0.7641078192857804,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "김다현",
+          "rank": 7,
+          "previous_rank": 9,
+          "delta": 2
+        }
+      ],
+      "fallers": [
+        {
+          "name": "영탁",
+          "rank": 8,
+          "previous_rank": 7,
+          "delta": -1
+        },
+        {
+          "name": "남진",
+          "rank": 9,
+          "previous_rank": 8,
+          "delta": -1
+        }
+      ],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 91,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 44,
+          "share": 0.4835164835164835
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 20,
+          "share": 0.21978021978021978
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 14,
+          "share": 0.15384615384615385
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 10,
+          "share": 0.10989010989010989
+        },
+        {
+          "type": "community",
+          "label": "커뮤니티",
+          "count": 3,
+          "share": 0.03296703296703297
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 44,
+        "share": 0.4835164835164835
+      },
+      "top_named_type": {
+        "type": "portal",
+        "label": "포털",
+        "count": 20,
+        "share": 0.21978021978021978
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 12,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 4곳이 '송가인'을 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '박지현'(합의도 53%), 가장 고르게 불린 브랜드는 '이찬원'(86%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 9위→7위 '김다현', 가장 많이 내린 브랜드는 7위→8위 '영탁'이에요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '포털'(22%)이에요.",
+      "'Claude'는 '임영웅'을 1위로 지목해 전체 1위 '송가인'과 갈렸어요."
+    ]
+  }
+}

@@ -1,0 +1,1818 @@
+{
+  "meta": {
+    "mode": "snapshot",
+    "has_live_api": false,
+    "language": "ko",
+    "week_start": "2026-12-20",
+    "week_label": "2026-52",
+    "edition": "2026년 12월 20일",
+    "previous_week": "2026-12-13",
+    "methodology_version": "v7.2",
+    "generated_at": "2026-12-21T00:50:00.000Z",
+    "source": "출처: GenRank.com",
+    "source_url": "https://www.genrank.com/ko-kr",
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "notice": "실시간 API 키가 연결되지 않아 주간 스냅샷(2026-52주 공개 데이터)으로 표시해요. 같은 형식의 데이터를 API로 매주 자동 갱신하는 파이프라인이 연결되어 있습니다."
+  },
+  "category": {
+    "key": "content-film-korean",
+    "name": "한국 영화",
+    "emoji": "🎬",
+    "parent": "콘텐츠 및 미디어",
+    "questions": 8,
+    "brands": 275,
+    "source_url": "https://www.genrank.com/ko-kr/c/content-film-korean"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "slug": "기생충",
+      "name": "기생충",
+      "score": 206.6,
+      "previous_rank": 1,
+      "change": 0
+    },
+    {
+      "rank": 2,
+      "slug": "살인의-추억",
+      "name": "살인의 추억",
+      "score": 156.9,
+      "previous_rank": 2,
+      "change": 0
+    },
+    {
+      "rank": 3,
+      "slug": "극한직업",
+      "name": "극한직업",
+      "score": 130.5,
+      "previous_rank": 3,
+      "change": 0
+    },
+    {
+      "rank": 4,
+      "slug": "올드보이",
+      "name": "올드보이",
+      "score": 130.3,
+      "previous_rank": 4,
+      "change": 0
+    },
+    {
+      "rank": 5,
+      "slug": "명량",
+      "name": "명량",
+      "score": 116,
+      "previous_rank": 5,
+      "change": 0
+    },
+    {
+      "rank": 6,
+      "slug": "국제시장",
+      "name": "국제시장",
+      "score": 107.8,
+      "previous_rank": 6,
+      "change": 0
+    },
+    {
+      "rank": 7,
+      "slug": "왕과-사는-남자",
+      "name": "왕과 사는 남자",
+      "score": 94.5,
+      "previous_rank": 7,
+      "change": 0
+    },
+    {
+      "rank": 8,
+      "slug": "곡성",
+      "name": "곡성",
+      "score": 84.8,
+      "previous_rank": 9,
+      "change": 1
+    },
+    {
+      "rank": 9,
+      "slug": "추격자",
+      "name": "추격자",
+      "score": 78.9,
+      "previous_rank": 11,
+      "change": 2
+    },
+    {
+      "rank": 10,
+      "slug": "파묘",
+      "name": "파묘",
+      "score": 77.3,
+      "previous_rank": 14,
+      "change": 4
+    }
+  ],
+  "history": {
+    "weeks": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "entities": [
+      {
+        "name": "기생충",
+        "current_rank": 1,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 1
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "name": "살인의 추억",
+        "current_rank": 2,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 2
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "name": "극한직업",
+        "current_rank": 3,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "name": "올드보이",
+        "current_rank": 4,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "name": "명량",
+        "current_rank": 5,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "name": "국제시장",
+        "current_rank": 6,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 4
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 6
+          }
+        ]
+      },
+      {
+        "name": "왕과 사는 남자",
+        "current_rank": 7,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 5
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 6
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 7
+          }
+        ]
+      },
+      {
+        "name": "곡성",
+        "current_rank": 8,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "name": "추격자",
+        "current_rank": 9,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 9
+          }
+        ]
+      },
+      {
+        "name": "파묘",
+        "current_rank": 10,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 10
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 19
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 17
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 15
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 14
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 10
+          }
+        ]
+      },
+      {
+        "name": "7번방의 선물",
+        "current_rank": 11,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 22
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 23
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 12
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 9
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 11
+          }
+        ]
+      },
+      {
+        "name": "하녀",
+        "current_rank": 14,
+        "points": [
+          {
+            "week_start": "2026-11-01",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-08",
+            "rank": 7
+          },
+          {
+            "week_start": "2026-11-15",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-22",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-11-29",
+            "rank": 8
+          },
+          {
+            "week_start": "2026-12-06",
+            "rank": 11
+          },
+          {
+            "week_start": "2026-12-13",
+            "rank": 13
+          },
+          {
+            "week_start": "2026-12-20",
+            "rank": 14
+          }
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "surfaces": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "color": "#34D399"
+      },
+      {
+        "id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "color": "#A3E635"
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "color": "#F08A5D"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "color": "#60A5FA"
+      },
+      {
+        "id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "color": "#FBBF24"
+      },
+      {
+        "id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "color": "#C084FC"
+      }
+    ],
+    "trials": 32,
+    "window": {
+      "from_week": "2026-11-29",
+      "to_week": "2026-12-20"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "기생충",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 10,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "살인의 추억",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "극한직업",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 7,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "올드보이",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 10,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 7,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "명량",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 7,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "국제시장",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "왕과 사는 남자",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 2,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 6,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "곡성",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 3,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "추격자",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 3,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 3,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 4,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "파묘",
+        "cells": [
+          {
+            "surface_id": "chatgpt",
+            "mentions": 5,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "mentions": 3,
+            "trials": 32
+          }
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "week_start": "2026-12-20",
+    "types_partial": false,
+    "domains": [
+      {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 17,
+        "move": ""
+      },
+      {
+        "rank": 2,
+        "domain": "youtube.com",
+        "type": "social",
+        "type_label": "소셜",
+        "responses": 6,
+        "move": ""
+      },
+      {
+        "rank": 31,
+        "domain": "search.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 5,
+        "move": ""
+      },
+      {
+        "rank": 44,
+        "domain": "ko.wikipedia.org",
+        "type": "reference",
+        "type_label": "참고 자료",
+        "responses": 5,
+        "move": ""
+      },
+      {
+        "rank": 5,
+        "domain": "cine21.com",
+        "type": "other",
+        "type_label": "그 외",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 6,
+        "domain": "magazine.kofic.or.kr",
+        "type": "public",
+        "type_label": "공공",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 74,
+        "domain": "namu.wiki",
+        "type": "reference",
+        "type_label": "참고 자료",
+        "responses": 4,
+        "move": ""
+      },
+      {
+        "rank": 81,
+        "domain": "a-ha.io",
+        "type": "community",
+        "type_label": "커뮤니티",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 9,
+        "domain": "kmdb.or.kr",
+        "type": "public",
+        "type_label": "공공",
+        "responses": 3,
+        "move": ""
+      },
+      {
+        "rank": 10,
+        "domain": "koreanfilm.or.kr",
+        "type": "public",
+        "type_label": "공공",
+        "responses": 3,
+        "move": ""
+      }
+    ],
+    "types": [
+      {
+        "type": "other",
+        "label": "그 외",
+        "count": 41,
+        "share": 0.3153846153846154
+      },
+      {
+        "type": "portal",
+        "label": "포털",
+        "count": 32,
+        "share": 0.24615384615384617
+      },
+      {
+        "type": "media",
+        "label": "언론",
+        "count": 15,
+        "share": 0.11538461538461539
+      },
+      {
+        "type": "public",
+        "label": "공공",
+        "count": 14,
+        "share": 0.1076923076923077
+      },
+      {
+        "type": "reference",
+        "label": "참고 자료",
+        "count": 11,
+        "share": 0.08461538461538462
+      },
+      {
+        "type": "community",
+        "label": "커뮤니티",
+        "count": 9,
+        "share": 0.06923076923076923
+      },
+      {
+        "type": "social",
+        "label": "소셜",
+        "count": 8,
+        "share": 0.06153846153846154
+      }
+    ]
+  },
+  "analysis": {
+    "consensus_index": 75,
+    "divergence_index": 25,
+    "grade": {
+      "code": "mixed",
+      "label": "살짝 갈림",
+      "emoji": "🤔",
+      "desc": "AI마다 취향이 조금씩 달라요."
+    },
+    "top_pick_agreement": {
+      "agree": 5,
+      "total": 6,
+      "picks": [
+        {
+          "surface_id": "chatgpt",
+          "name": "ChatGPT",
+          "entity": "기생충",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-briefing",
+          "name": "네이버 AI 브리핑",
+          "entity": "극한직업",
+          "entity_rank": 3,
+          "matches_overall": false
+        },
+        {
+          "surface_id": "claude",
+          "name": "Claude",
+          "entity": "기생충",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "gemini",
+          "name": "Gemini",
+          "entity": "기생충",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "google-aio",
+          "name": "구글 AI 개요",
+          "entity": "기생충",
+          "entity_rank": 1,
+          "matches_overall": true
+        },
+        {
+          "surface_id": "naver-tab",
+          "name": "네이버 AI탭",
+          "entity": "기생충",
+          "entity_rank": 1,
+          "matches_overall": true
+        }
+      ]
+    },
+    "entity_consensus": [
+      {
+        "name": "기생충",
+        "rank": 1,
+        "score": 206.6,
+        "consensus": 0.8930121035369226,
+        "consensus_pct": 89,
+        "mean_rate": 0.3229166666666667,
+        "min_rate": 0.25,
+        "max_rate": 0.34375,
+        "spread": 0.09375,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.3125,
+            "mentions": 10,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "살인의 추억",
+        "rank": 2,
+        "score": 156.9,
+        "consensus": 0.5935112090522808,
+        "consensus_pct": 59,
+        "mean_rate": 0.24479166666666666,
+        "min_rate": 0.09375,
+        "max_rate": 0.34375,
+        "spread": 0.25,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.28125,
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.28125,
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.09375,
+            "mentions": 3,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "극한직업",
+        "rank": 3,
+        "score": 130.5,
+        "consensus": 0.7043525623188873,
+        "consensus_pct": 70,
+        "mean_rate": 0.234375,
+        "min_rate": 0.125,
+        "max_rate": 0.34375,
+        "spread": 0.21875,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.34375,
+            "mentions": 11,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.1875,
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.28125,
+            "mentions": 9,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.25,
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "올드보이",
+        "rank": 4,
+        "score": 130.3,
+        "consensus": 0.8154083586018206,
+        "consensus_pct": 82,
+        "mean_rate": 0.234375,
+        "min_rate": 0.1875,
+        "max_rate": 0.3125,
+        "spread": 0.125,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.1875,
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.1875,
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.3125,
+            "mentions": 10,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.25,
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.25,
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          }
+        ]
+      },
+      {
+        "name": "명량",
+        "rank": 5,
+        "score": 116,
+        "consensus": 0.7454124613913422,
+        "consensus_pct": 75,
+        "mean_rate": 0.1875,
+        "min_rate": 0.125,
+        "max_rate": 0.25,
+        "spread": 0.125,
+        "rates": [
+          {
+            "surface_id": "chatgpt",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-briefing",
+            "rate": 0.25,
+            "mentions": 8,
+            "trials": 32
+          },
+          {
+            "surface_id": "claude",
+            "rate": 0.125,
+            "mentions": 4,
+            "trials": 32
+          },
+          {
+            "surface_id": "gemini",
+            "rate": 0.1875,
+            "mentions": 6,
+            "trials": 32
+          },
+          {
+            "surface_id": "google-aio",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          },
+          {
+            "surface_id": "naver-tab",
+            "rate": 0.21875,
+            "mentions": 7,
+            "trials": 32
+          }
+        ]
+      }
+    ],
+    "most_divisive": {
+      "name": "살인의 추억",
+      "rank": 2,
+      "score": 156.9,
+      "consensus": 0.5935112090522808,
+      "consensus_pct": 59,
+      "mean_rate": 0.24479166666666666,
+      "min_rate": 0.09375,
+      "max_rate": 0.34375,
+      "spread": 0.25,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.28125,
+          "mentions": 9,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.125,
+          "mentions": 4,
+          "trials": 32
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.34375,
+          "mentions": 11,
+          "trials": 32
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.34375,
+          "mentions": 11,
+          "trials": 32
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.28125,
+          "mentions": 9,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.09375,
+          "mentions": 3,
+          "trials": 32
+        }
+      ]
+    },
+    "most_consistent": {
+      "name": "기생충",
+      "rank": 1,
+      "score": 206.6,
+      "consensus": 0.8930121035369226,
+      "consensus_pct": 89,
+      "mean_rate": 0.3229166666666667,
+      "min_rate": 0.25,
+      "max_rate": 0.34375,
+      "spread": 0.09375,
+      "rates": [
+        {
+          "surface_id": "chatgpt",
+          "rate": 0.34375,
+          "mentions": 11,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-briefing",
+          "rate": 0.25,
+          "mentions": 8,
+          "trials": 32
+        },
+        {
+          "surface_id": "claude",
+          "rate": 0.34375,
+          "mentions": 11,
+          "trials": 32
+        },
+        {
+          "surface_id": "gemini",
+          "rate": 0.34375,
+          "mentions": 11,
+          "trials": 32
+        },
+        {
+          "surface_id": "google-aio",
+          "rate": 0.34375,
+          "mentions": 11,
+          "trials": 32
+        },
+        {
+          "surface_id": "naver-tab",
+          "rate": 0.3125,
+          "mentions": 10,
+          "trials": 32
+        }
+      ]
+    },
+    "surface_profiles": [
+      {
+        "surface_id": "chatgpt",
+        "name": "ChatGPT",
+        "model": "GPT-6 Luna",
+        "weight": 0.25,
+        "avg_rate": 0.2125,
+        "coverage": 8,
+        "top_pick": "기생충",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.34375,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-briefing",
+        "name": "네이버 AI 브리핑",
+        "model": "Naver AI Briefing",
+        "weight": 0.23,
+        "avg_rate": 0.23125,
+        "coverage": 8,
+        "top_pick": "극한직업",
+        "top_pick_rank": 3,
+        "top_pick_rate": 0.34375,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": false,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "claude",
+        "name": "Claude",
+        "model": "Claude Haiku 5.5",
+        "weight": 0.19,
+        "avg_rate": 0.2625,
+        "coverage": 8,
+        "top_pick": "기생충",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.34375,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "gemini",
+        "name": "Gemini",
+        "model": "Gemini 3.5 Flash-Lite",
+        "weight": 0.16,
+        "avg_rate": 0.28125,
+        "coverage": 8,
+        "top_pick": "기생충",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.34375,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": true,
+        "lean": "wide",
+        "lean_label": "넓게 언급"
+      },
+      {
+        "surface_id": "google-aio",
+        "name": "구글 AI 개요",
+        "model": "Google AI Overviews",
+        "weight": 0.09,
+        "avg_rate": 0.26875,
+        "coverage": 8,
+        "top_pick": "기생충",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.34375,
+        "top_pick_mentions": 11,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      },
+      {
+        "surface_id": "naver-tab",
+        "name": "네이버 AI탭",
+        "model": "Naver AI Tab",
+        "weight": 0.08,
+        "avg_rate": 0.2125,
+        "coverage": 8,
+        "top_pick": "기생충",
+        "top_pick_rank": 1,
+        "top_pick_rate": 0.3125,
+        "top_pick_mentions": 10,
+        "agrees_with_majority": true,
+        "lean": "mid",
+        "lean_label": "고르게 언급"
+      }
+    ],
+    "pairwise_agreement": {
+      "surface_ids": [
+        "chatgpt",
+        "naver-briefing",
+        "claude",
+        "gemini",
+        "google-aio",
+        "naver-tab"
+      ],
+      "values": [
+        [
+          1,
+          -0.5031546054266276,
+          0.7813110423097388,
+          0.6957729736585968,
+          0.7081974910453575,
+          0.04458689170643705
+        ],
+        [
+          -0.5031546054266276,
+          1,
+          -0.4472135954999579,
+          -0.037039859874359614,
+          -0.08642633970683909,
+          0.5190289256303792
+        ],
+        [
+          0.7813110423097388,
+          -0.4472135954999579,
+          1,
+          0.49694186733680945,
+          0.5644277999381045,
+          -0.06290427967469976
+        ],
+        [
+          0.6957729736585968,
+          -0.037039859874359614,
+          0.49694186733680945,
+          1,
+          0.9634146341463414,
+          0.3125977020502221
+        ],
+        [
+          0.7081974910453575,
+          -0.08642633970683909,
+          0.5644277999381045,
+          0.9634146341463414,
+          1,
+          0.4563926449933242
+        ],
+        [
+          0.04458689170643705,
+          0.5190289256303792,
+          -0.06290427967469976,
+          0.3125977020502221,
+          0.4563926449933242,
+          1
+        ]
+      ]
+    },
+    "movers": {
+      "risers": [
+        {
+          "name": "파묘",
+          "rank": 10,
+          "previous_rank": 14,
+          "delta": 4
+        },
+        {
+          "name": "추격자",
+          "rank": 9,
+          "previous_rank": 11,
+          "delta": 2
+        },
+        {
+          "name": "곡성",
+          "rank": 8,
+          "previous_rank": 9,
+          "delta": 1
+        }
+      ],
+      "fallers": [],
+      "newcomers": []
+    },
+    "source_bias": {
+      "week_start": "2026-12-20",
+      "total_typed_responses": 130,
+      "types": [
+        {
+          "type": "other",
+          "label": "그 외",
+          "count": 41,
+          "share": 0.3153846153846154
+        },
+        {
+          "type": "portal",
+          "label": "포털",
+          "count": 32,
+          "share": 0.24615384615384617
+        },
+        {
+          "type": "media",
+          "label": "언론",
+          "count": 15,
+          "share": 0.11538461538461539
+        },
+        {
+          "type": "public",
+          "label": "공공",
+          "count": 14,
+          "share": 0.1076923076923077
+        },
+        {
+          "type": "reference",
+          "label": "참고 자료",
+          "count": 11,
+          "share": 0.08461538461538462
+        },
+        {
+          "type": "community",
+          "label": "커뮤니티",
+          "count": 9,
+          "share": 0.06923076923076923
+        },
+        {
+          "type": "social",
+          "label": "소셜",
+          "count": 8,
+          "share": 0.06153846153846154
+        }
+      ],
+      "top_type": {
+        "type": "other",
+        "label": "그 외",
+        "count": 41,
+        "share": 0.3153846153846154
+      },
+      "top_named_type": {
+        "type": "portal",
+        "label": "포털",
+        "count": 32,
+        "share": 0.24615384615384617
+      },
+      "top_domain": {
+        "rank": 1,
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "type_label": "포털",
+        "responses": 17,
+        "move": ""
+      }
+    },
+    "headlines": [
+      "AI 6곳 중 5곳이 '기생충'을 1위로 꼽았어요.",
+      "가장 의견이 갈린 브랜드는 '살인의 추억'(합의도 59%), 가장 고르게 불린 브랜드는 '기생충'(89%)예요.",
+      "지난주 대비 가장 많이 오른 브랜드는 14위→10위 '파묘'예요.",
+      "가장 많이 인용된 사이트는 blog.naver.com이고, 출처 유형 중 가장 많은 건 '포털'(25%)이에요.",
+      "'네이버 AI 브리핑'은 '극한직업'을 1위로 지목해 전체 1위 '기생충'과 갈렸어요."
+    ]
+  }
+}
